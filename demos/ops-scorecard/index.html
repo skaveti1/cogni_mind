@@ -1414,17 +1414,18 @@ function todo(v){
   }
   if(v==='trends')return M().filter(m=>m.why).map(m=>({st:pill(m),t:m.n+': '+m.v,m:m.why,own:m.owner,b:nudge('m-'+m.k,m.owner,m.n+' is '+m.v+'. '+m.why)}));
   if(v==='president'){
-    const n=C.filter(c=>c.status!=='ok').length;
-    return [{st:'<span class="st info"><i></i>Drafted</span>',t:'Read the summary, edit it, then send it.',b:'<button type="button" class="btn sm primary" data-act="copy">Copy the summary</button>'},
-      {st:n?'<span class="st risk"><i></i>Open</span>':'<span class="st ok"><i></i>Clear</span>',t:pl(n,'problem')+(n===1?' is':' are')+' open. Each has an owner and a fix.',b:'<button type="button" class="btn sm" data-act="view" data-k="today">Scorecard</button>'}];
+    const ok1=st.opt.c1==='p1',n=C.filter(c=>c.status!=='ok'&&c.k!=='c1').length;
+    return [ok1?{st:'<span class="st ok"><i></i>Approved</span>',t:'The late orders ship from Central. Customers get them before the promised dates.'}
+      :{st:'<span class="st risk"><i></i>Needs your OK</span>',t:'Ship the 3 late orders from Central.',m:'About $2,900 more in freight. Customers get their orders on time.',b:'<button type="button" class="btn sm primary" data-act="opt" data-k="c1" data-o="p1">Approve</button>'},
+      {st:'<span class="st info"><i></i>Team on it</span>',t:n?pl(n,'other item')+' handled by the team. Each has an owner and a fix.':'Nothing else open.',m:'Nothing needed from you.',b:'<button type="button" class="btn sm" data-act="view" data-k="today">See progress</button>'}];
   }
   return [];
 }
 const RAILV=['today','transit','inventory','orders','planning','trends','sales','president'];
-const RAILQ={today:['q-otd','r-canal'],transit:['q-where','q-week'],inventory:['q-free','r-scn'],orders:['q-cust','q-where'],planning:['r-canal','r-scn'],trends:['q-otd','r-exp'],sales:['q-free','q-cust'],president:['q-otd','r-exp']};
+const RAILQ={today:['q-otd','r-canal'],transit:['q-where','q-week'],inventory:['q-free','r-scn'],orders:['q-cust','q-where'],planning:['r-canal','r-scn'],trends:['q-otd','r-exp'],sales:['q-free','q-cust'],president:['q-otd','r-scn']};
 function railHTML(v){
   const items=todo(v);
-  return `<div class="card todo"${v==='today'?' id="fu"':''}><div class="hd"><div class="grow"><h2>To do today</h2><p class="meta">Each item has one next step.</p></div><span class="count">${items.length}</span></div><ul class="rl">${items.map(rItem).join('')}</ul></div>
+  return `<div class="card todo"${v==='today'?' id="fu"':''}><div class="hd"><div class="grow"><h2>To do today</h2><p class="meta">Each item has one next step.</p></div><span class="count">${v==='president'?items.filter(i=>i.b&&/primary/.test(i.b)).length:items.length}</span></div><ul class="rl">${items.map(rItem).join('')}</ul></div>
   <div class="card"><div class="hd"><div class="grow"><h2 class="cwl">${CW}Ask the co-worker</h2><p class="meta">The same analyst answers in Teams.</p></div></div>
     <div class="bd askc">${RAILQ[v].map(k=>`<button type="button" class="qchip" data-act="askq" data-k="${k}">${QL[k]}</button>`).join('')}<button type="button" class="btn sm" data-act="ask" style="align-self:flex-start">More questions</button></div></div>`;
 }

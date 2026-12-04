@@ -497,6 +497,7 @@ tr.stale td{color:var(--mute)}
 .cf{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:600;border-radius:999px;padding:1px 8px;white-space:nowrap;font-family:var(--sans)}
 .cf i{width:6px;height:6px;border-radius:50%;background:currentColor;flex:none}
 .cf.hi{background:var(--ok-bg);color:var(--ok)} .cf.md{background:var(--warn-bg);color:var(--warn)} .cf.lo{background:var(--bad-bg);color:var(--bad)}
+.pu textarea{width:100%;min-height:330px;font:inherit;font-size:13.5px;line-height:1.55;color:var(--ink);background:var(--canvas);border:1px solid var(--line-2);border-radius:8px;padding:11px 12px;resize:vertical}
 .cfbox{border:1px solid var(--line);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:6px}
 .cfbox .arow{align-items:center}
 .cfbox .facts{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -886,6 +887,19 @@ function followups(){
   return list;
 }
 
+/* The update the ops lead sends the president. Drafted from today's numbers; she edits and sends it. */
+function presDraft(){
+  const dateShort=now.toLocaleDateString('en-US',{month:'long',day:'numeric'}),lo=LO(),lv=lateVal(),ok1=st.opt.c1==='p1';
+  const canal=ok1?'The Panama Canal wait is handled. The late orders now ship from Central and arrive before their promised dates.':lateOrders(C[0]).length?'A Panama Canal wait put '+pl(lateOrders(C[0]).length,'order')+' behind. The team has a fix for each one, so no customer gets a late order.':'Every open order is on its promised date.';
+  const ask=ok1?'Thanks for approving the Central shipments.':lv?'One decision needs your OK: ship the 3 late orders from Central, about $2,900 more in freight. It is waiting on your page.':'Nothing needs your OK this week.';
+  return 'Hi [name],\n\nQuick operations update for '+dateShort+'.\n\n- Sales is ahead of plan, and direct orders keep growing.\n- '+canal+'\n- On-time delivery is 87% against a 95% target. It is recovering as the delayed ships arrive.\n- Inventory turns are 3.7 against a target of 5.0. The team is working down $5.3M in slow stock.\n\n'+ask+'\n\nThe live numbers are on your page any time.\n\nMaya';
+}
+function puCard(){
+  const t=st.puEdit!=null?st.puEdit:presDraft();
+  return `<div class="card pu" id="pu"><div class="hd"><div class="grow"><h2 class="cwl">${CW}Send an update to the president</h2><p class="meta">Drafted from today's numbers. Edit it, then send. He can also check his own page any time.</p></div>${st.puSent?'<span class="st ok"><i></i>Sent</span>':'<span class="st info"><i></i>Draft</span>'}</div>
+    <div class="bd"><textarea id="pu-text" aria-label="Update to the president">${t.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</textarea>
+      <div class="arow" style="align-items:center"><span class="meta">${st.puSent?'Sent. A copy is in your sent items.':'Nothing goes out until you press Send.'}</span><span class="btns"><button type="button" class="btn sm" data-act="view" data-k="president">See his page</button><button type="button" class="btn sm" data-act="copy">Copy</button><button type="button" class="btn sm primary" data-act="pusend">${st.puSent?'Send again':'Send'}</button></span></div></div></div>`;
+}
 function today(){
   const u=st.units;
   const hr=now.getHours(),greet=hr<12?'Good morning':hr<18?'Good afternoon':'Good evening';
@@ -924,7 +938,8 @@ function today(){
   <div class="path" aria-label="Shipments by step, from the factory to the dealer">${path}</div>
   <div class="card" id="team"><div class="hd"><div class="grow"><h2>From your team</h2><p class="meta">Replies in Teams come back here. The co-worker turns each one into an update for the ERP or CRM. A person approves it.</p></div><span class="meta">${st.replies.length} ${st.replies.length===1?'reply':'replies'}</span></div>
     <div>${st.replies.map(r=>reply(r[0],r[1])).join('')}</div>
-  </div>`;
+  </div>
+  ${puCard()}`;
 }
 
 function detail(c){
@@ -1287,7 +1302,7 @@ function president(){
   $('#v-president').innerHTML=`
   <div class="note"><span class="badge">Live</span><span>The president signs in and sees this page any time, with today's numbers. Nobody has to send a report. Updated 6:12 AM.</span></div>
   <div id="brief" class="pgs">
-    <div class="card pvsum ${cls(allS)}"><div class="hd"><div class="grow"><h2>The business today, ${dateShort}</h2></div>${PILL(allS,'Mostly on track')}<button type="button" class="btn sm" data-act="copy">Copy the summary</button></div>
+    <div class="card pvsum ${cls(allS)}"><div class="hd"><div class="grow"><h2>The business today, ${dateShort}</h2></div>${PILL(allS,'Mostly on track')}</div>
       <div class="bd"><p class="lead">${summary}</p></div></div>
     ${lv||ok1?ask:''}
     <div class="split even">
@@ -1389,7 +1404,7 @@ function todo(v){
   const fu=followups(),inv=fu[fu.length-2],ord=fu[fu.length-1],asF=f=>({st:f.st,t:f.t,m:f.m,own:f.owner,b:nudge(f.k,f.owner,f.ctx||f.t)+f.view});
   if(v==='today'){
     const rep=st.replies.filter(r=>!st.rdone[r[0]]).map(r=>({st:'<span class="st info"><i></i>Reply in Teams</span>',t:RPL[r[0]].who+' replied. An update for the '+RPL[r[0]].sys+' is ready.',b:`<button type="button" class="btn sm primary" data-act="rupd" data-k="${r[0]}">Approve update</button>`}));
-    return probItems().concat(rep,[asF(inv),asF(ord),{st:'<span class="st info"><i></i>Drafted</span>',t:'The update for the president is written.',m:'One page, from today\'s numbers.',b:'<button type="button" class="btn sm" data-act="view" data-k="president">Read it</button>'}]);
+    return probItems().concat(rep,[asF(inv),asF(ord),{st:st.puSent?'<span class="st ok"><i></i>Sent</span>':'<span class="st info"><i></i>Drafted</span>',t:st.puSent?'Your update to the president went out.':'Your update to the president is drafted.',m:'From today\'s numbers. Edit it, then send.',b:'<button type="button" class="btn sm" data-act="pu">'+(st.puSent?'See it':'Review')+'</button>'}]);
   }
   if(v==='transit'){
     const pend=[];C.forEach(c=>c.acts.forEach(a=>{if(!st.done[a.k])pend.push(c);}));
@@ -1626,9 +1641,9 @@ document.addEventListener('click',e=>{
   else if(a==='opt'){chooseOpt(k,el.dataset.o);RENDER[cur]();toast('Option chosen. Demo workspace: nothing was changed.');}
   else if(a==='acls'){st.ac=k===''?null:+k;st.aw='all';st.as='all';inventory();}
   else if(a==='copy'){
-    const b=$('#brief'),text=b.innerText;
+    const b=$('#pu-text');if(!b)return;const text=b.value;
     const done=()=>toast('Copied.');
-    const fallback=()=>{const r=document.createRange();r.selectNodeContents(b);const s=window.getSelection();s.removeAllRanges();s.addRange(r);toast('The summary is selected. Copy it with your keyboard.');};
+    const fallback=()=>{b.focus();b.select();toast('The update is selected. Copy it with your keyboard.');};
     try{navigator.clipboard.writeText(text).then(done,fallback);}catch(err){fallback();}
   }
   else if(a==='awh'){st.aw=k;inventory();}
@@ -1645,6 +1660,8 @@ document.addEventListener('click',e=>{
   const el=e.target.closest('[data-act]');if(!el)return;
   const a=el.dataset.act,k=el.dataset.k;
   if(a==='more'){st.more=!st.more;today();}
+  else if(a==='pu'){go('today');setTimeout(()=>{const p=$('#pu');if(p)p.scrollIntoView({block:'start'});},80);}
+  else if(a==='pusend'){const t=$('#pu-text');if(t)st.puEdit=t.value;st.puSent=true;today();setTimeout(()=>{const p=$('#pu');if(p)p.scrollIntoView({block:'nearest'});},30);toast('Sent to the president. Demo workspace: nothing was sent.');}
   else if(a==='unit'){st.units=k==='u';today();}
   else if(a==='railtog'){
     if(window.matchMedia('(max-width:1180px)').matches){const r=$('#v-'+cur+' .rail');if(r)r.scrollIntoView({block:'start'});}
@@ -1667,6 +1684,7 @@ document.addEventListener('click',e=>{
   else if(a==='open'||a==='view'){closeAsk();}
   else if(a==='sel'){const d=$('#detail');if(d&&!window.matchMedia('(max-width:1180px)').matches&&getComputedStyle(d.parentElement).gridTemplateColumns.split(' ').length<2)d.scrollIntoView({block:'start'});}
 });
+document.addEventListener('input',e=>{if(e.target.id==='pu-text')st.puEdit=e.target.value;});
 document.addEventListener('input',e=>{if(e.target.id==='sc-share'){st.sc.share=+e.target.value;st.sc.sent=false;$('#sc-val').textContent=st.sc.share+'%';$('#sc-out').innerHTML=scOut();}});
 document.addEventListener('change',e=>{if(e.target.id==='sc-canal'){st.sc.canal=e.target.checked;st.sc.sent=false;$('#sc-out').innerHTML=scOut();}});
 window.addEventListener('hashchange',route);

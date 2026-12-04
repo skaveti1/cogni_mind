@@ -12,7 +12,7 @@ export function StepIngest({ onExtract }: { onExtract: () => void }) {
           Upload the engineering spec
         </h1>
         <p className="mt-1.5 text-[0.9rem] leading-relaxed text-ink-soft">
-          ACS feeds in the scanned DL-2400 spec. Everything downstream is
+          Kestrel feeds in the scanned DL-2400 spec. Everything downstream is
           grounded in this document.
         </p>
       </div>

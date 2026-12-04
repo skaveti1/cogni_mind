@@ -19,13 +19,13 @@ export function Frame({
   return (
     <div className="scroll-soft mx-auto flex h-full max-w-3xl flex-col justify-center overflow-y-auto py-2">
       <p className="font-mono text-[0.62rem] font-medium uppercase tracking-[0.16em] text-muted">
-        ACS · Product Lifecycle
+        Kestrel · Product Lifecycle
       </p>
       <h1 className="mt-3 font-serif text-[2.1rem] leading-[1.15] text-ink sm:text-[2.5rem]">
         Turn a 1987 spec into governed product data
       </h1>
       <p className="mt-3 max-w-2xl text-[0.98rem] leading-relaxed text-ink-soft">
-        ACS still builds the DL-2400 brass latch from a scanned spec. Watch the
+        Kestrel still builds the DL-2400 brass latch from a scanned spec. Watch the
         spec become a checked data sheet — then keep every downstream document
         current.
       </p>

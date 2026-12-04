@@ -1,26 +1,26 @@
 SKU;Artikelbeschreibung;Kategorie;Hersteller;Lieferant;Ansprechpartner;Einzelpreis;Währung;Einheit;Lagermenge;Mindestbestellmenge;Lieferzeit_Tage;Gewicht_kg;Länge_mm;Breite_mm;Höhe_mm;Zolltarifnummer;Lagerort
 SU-2024-00001;Anlaufkondensator – 64 µF, 370 V. Marke: Baltimo.;Anlaufkondensator;Baltimo;Kälte-Technik GmbH;D. Thompson;17,14;EUR;Stk;35;10;5;6,930;107;325;365;827780;Halle 3
 SU-2024-00002;Schütz – 30A, 3-polig, 24V coil. Marke: KlimaTech.;Schütz;KlimaTech;Wärmepunkt AG;T. Schmidt;59,48;EUR;Stk;200;1;42;0,280;652;246;515;822840;Halle 3
-SU-2024-00003;Schütz – 30A, 2-polig, 120V coil. Marke: Zephyr Air.;Schütz;Zephyr Air;Kälte-Technik GmbH;H. Yamamoto;32,49;EUR;Stk;12;1;37;3,920;822;336;292;855438;Lager Süd
+SU-2024-00003;Schütz – 30A, 2-polig, 120V coil. Marke: Aerion Air.;Schütz;Aerion Air;Kälte-Technik GmbH;H. Yamamoto;32,49;EUR;Stk;12;1;37;3,920;822;336;292;855438;Lager Süd
 SU-2024-00004;Lüfterrad – 18 in, 5 blade, CW. Marke: CryoStar.;Lüfterrad;CryoStar;Kälte-Technik GmbH;J. Alvarez;85,61;EUR;Stk;350;1;36;1,100;672;485;516;856410;Halle 3
 SU-2024-00005;Flammenfühler – 2 in, ceramic. Marke: ProCool.;Flammenfühler;ProCool;Kälte-Technik GmbH;J. Alvarez;32,41;EUR;Stk;350;5;24;7,830;859;603;62;827497;Lager Süd
 SU-2024-00006;Kondensatorlüftermotor – 5,00 PS, 120 V, dreiphasig, 825 RPM, 4-polig. Marke: KlimaTech.;Kondensatorlüftermotor;KlimaTech;EuroKlima Handel;K. O'Brien;150,55;EUR;Stk;0;1;7;24,340;590;250;317;824194;Lager Süd
 SU-2024-00007;Kompressor – 1 ton, 230 V, dreiphasig, R-410A. Marke: Magnadyne.;Kompressor;Magnadyne;EuroKlima Handel;D. Thompson;1.517,82;EUR;Stk;500;5;17;11,520;763;262;482;844310;Halle 3
 SU-2024-00008;Kompressor – 3 ton, 230 V, einphasig, R-22. Marke: Vortec.;Kompressor;Vortec;Kälte-Technik GmbH;R. Patel;920,71;EUR;Stk;120;1;43;23,060;870;615;336;849884;Lager Süd
 SU-2024-00009;Lager – 1-3/16 in, ball. Marke: Baltimo.;Lager;Baltimo;EuroKlima Handel;B. Nowak;38,85;EUR;Stk;35;5;33;18,660;232;245;372;828618;Halle 3
-SU-2024-00010;Klappe – 8 in, barometric. Marke: Zephyr Air.;Klappe;Zephyr Air;Kälte-Technik GmbH;A. Rossi;203,72;EUR;Stk;0;10;8;0,600;843;485;157;850725;Halle 1
+SU-2024-00010;Klappe – 8 in, barometric. Marke: Aerion Air.;Klappe;Aerion Air;Kälte-Technik GmbH;A. Rossi;203,72;EUR;Stk;0;10;8;0,600;843;485;157;850725;Halle 1
 SU-2024-00011;Betriebskondensator – 40/5 µF, 370 V. Marke: Magnadyne.;Betriebskondensator;Magnadyne;EuroKlima Handel;P. Dubois;18,91;EUR;Stk;75;10;6;16,260;335;663;88;854912;Halle 2
 SU-2024-00012;Keilriemen – 5L450, cogged. Marke: Northwind.;Keilriemen;Northwind;Nordwind Komponenten;S. Kowalski;18,65;EUR;Stk;12;1;13;17,480;773;223;212;842446;Halle 3
 SU-2024-00013;Thermostat – smart, 24 V. Marke: CryoStar.;Thermostat;CryoStar;Kälte-Technik GmbH;S. Kowalski;152,46;EUR;Stk;5;1;13;6,550;566;602;391;828923;Lager Süd
 SU-2024-00014;Schütz – 20A, 3-polig, 24V coil. Marke: ThermoCore.;Schütz;ThermoCore;EuroKlima Handel;M. Chen;68,67;EUR;Stk;5;1;30;1,510;552;444;129;824994;Halle 1
-SU-2024-00015;Gebläserad – 10-1/2 in, 10 in wide, CCW. Marke: Zephyr Air.;Gebläserad;Zephyr Air;Kälte-Technik GmbH;K. O'Brien;107,12;EUR;Stk;20;1;5;22,420;751;626;494;840094;Lager Süd
+SU-2024-00015;Gebläserad – 10-1/2 in, 10 in wide, CCW. Marke: Aerion Air.;Gebläserad;Aerion Air;Kälte-Technik GmbH;K. O'Brien;107,12;EUR;Stk;20;1;5;22,420;751;626;494;840094;Lager Süd
 SU-2024-00016;Kondensatorlüftermotor – 0,25 PS, 240 V, einphasig, 825 RPM, 2-polig. Marke: ThermoCore.;Kondensatorlüftermotor;ThermoCore;Nordwind Komponenten;K. O'Brien;185,59;EUR;Stk;5;1;20;5,730;221;209;431;854947;Halle 3
 SU-2024-00017;Druckschalter – 2.0 in wc set, 0.1 diff. Marke: KlimaTech.;Druckschalter;KlimaTech;EuroKlima Handel;J. Alvarez;41,37;EUR;Stk;120;10;41;5,230;481;519;574;821680;Lager Süd
-SU-2024-00018;Transformator – 150 VA, 120V pri, 240V sec. Marke: Zephyr Air.;Transformator;Zephyr Air;EuroKlima Handel;K. O'Brien;46,10;EUR;Stk;12;1;15;4,310;199;331;58;851442;Halle 3
+SU-2024-00018;Transformator – 150 VA, 120V pri, 240V sec. Marke: Aerion Air.;Transformator;Aerion Air;EuroKlima Handel;K. O'Brien;46,10;EUR;Stk;12;1;15;4,310;199;331;58;851442;Halle 3
 SU-2024-00019;Schütz – 30A, 1-polig, 120V coil. Marke: CryoStar.;Schütz;CryoStar;Kälte-Technik GmbH;K. O'Brien;50,93;EUR;Stk;20;10;33;4,160;569;305;443;855274;Lager Süd
 SU-2024-00020;Anlaufkondensator – 124 µF, 370 V. Marke: AeroFlow.;Anlaufkondensator;AeroFlow;Wärmepunkt AG;E. Johansson;29,54;EUR;Stk;0;1;8;9,740;894;90;526;830880;Lager Süd
 SU-2024-00021;Transformator – 100 VA, 120V pri, 120V sec. Marke: KlimaTech.;Transformator;KlimaTech;Kälte-Technik GmbH;D. Thompson;67,04;EUR;Stk;50;1;4;11,990;593;81;345;820562;Lager Süd
-SU-2024-00022;Betriebskondensator – 15/5 µF, 370 V. Marke: Zephyr Air.;Betriebskondensator;Zephyr Air;Wärmepunkt AG;H. Yamamoto;15,99;EUR;Stk;0;10;11;13,010;669;433;234;832777;Halle 2
+SU-2024-00022;Betriebskondensator – 15/5 µF, 370 V. Marke: Aerion Air.;Betriebskondensator;Aerion Air;Wärmepunkt AG;H. Yamamoto;15,99;EUR;Stk;0;10;11;13,010;669;433;234;832777;Halle 2
 SU-2024-00023;Relais – 10A, 24V coil. Marke: AeroFlow.;Relais;AeroFlow;Wärmepunkt AG;H. Yamamoto;24,66;EUR;Stk;120;1;5;2,230;733;503;309;827527;Lager Süd
 SU-2024-00024;Steuerplatine – 24 V, ignition. Marke: Magnadyne.;Steuerplatine;Magnadyne;Nordwind Komponenten;L. Nguyen;146,02;EUR;Stk;12;5;45;23,250;804;609;142;826162;Lager Süd
 SU-2024-00025;Kondensatorlüftermotor – 0,50 PS, 24 V, dreiphasig, 825 RPM, 6-polig. Marke: AeroFlow.;Kondensatorlüftermotor;AeroFlow;EuroKlima Handel;P. Dubois;144,37;EUR;Stk;350;10;34;14,680;160;648;431;821679;Halle 2
@@ -31,7 +31,7 @@ SU-2024-00029;Gasventil – 1 in, 24 V, 250k BTU. Marke: Vortec.;Gasventil;Vorte
 SU-2024-00030;Transformator – 50 VA, 120V pri, 120V sec. Marke: ThermoCore.;Transformator;ThermoCore;EuroKlima Handel;C. Fernandez;78,92;EUR;Stk;12;1;44;3,600;468;402;150;849743;Lager Süd
 SU-2024-00031;Anlaufkondensator – 189 µF, 440 V. Marke: Baltimo.;Anlaufkondensator;Baltimo;Wärmepunkt AG;L. Nguyen;17,71;EUR;Stk;5;1;37;23,010;401;174;385;830489;Lager Süd
 SU-2024-00032;Doppel-Betriebskondensator – 70/5 µF, 440 V. Marke: CryoStar.;Doppel-Betriebskondensator;CryoStar;EuroKlima Handel;S. Kowalski;27,14;EUR;Stk;120;1;12;20,240;143;695;377;837545;Halle 2
-SU-2024-00033;Doppel-Betriebskondensator – 45/5 µF, 440 V. Marke: Zephyr Air.;Doppel-Betriebskondensator;Zephyr Air;Wärmepunkt AG;B. Nowak;24,49;EUR;Stk;500;1;25;13,100;463;260;551;841157;Halle 2
+SU-2024-00033;Doppel-Betriebskondensator – 45/5 µF, 440 V. Marke: Aerion Air.;Doppel-Betriebskondensator;Aerion Air;Wärmepunkt AG;B. Nowak;24,49;EUR;Stk;500;1;25;13,100;463;260;551;841157;Halle 2
 SU-2024-00034;Gebläserad – 10 in, 8 in wide, CW. Marke: Magnadyne.;Gebläserad;Magnadyne;EuroKlima Handel;B. Nowak;85,33;EUR;Stk;35;10;26;8,510;477;621;135;853760;Lager Süd
 SU-2024-00035;Betriebskondensator – 20/5 µF, 440 V. Marke: AeroFlow.;Betriebskondensator;AeroFlow;Kälte-Technik GmbH;D. Thompson;13,86;EUR;Stk;75;25;29;19,530;133;423;437;838736;Halle 3
 SU-2024-00036;Gebläsemotor – 3,00 PS, 230 V, einphasig, 825 RPM, 2-polig. Marke: Northwind.;Gebläsemotor;Northwind;Wärmepunkt AG;D. Thompson;219,21;EUR;Stk;500;1;27;20,710;486;605;270;820027;Halle 2
@@ -39,20 +39,20 @@ SU-2024-00037;Flammenfühler – 6 in, Kanthal. Marke: Vortec.;Flammenfühler;Vo
 SU-2024-00038;Verflüssigerregister – 3 ton, R-454B, 2 row. Marke: Baltimo.;Verflüssigerregister;Baltimo;EuroKlima Handel;E. Johansson;729,59;EUR;Stk;0;25;14;12,830;246;175;157;829815;Halle 3
 SU-2024-00039;Filter – 16x20x1, MERV 13. Marke: CryoStar.;Filter;CryoStar;Nordwind Komponenten;R. Patel;20,68;EUR;Stk;500;1;23;8,390;805;177;240;848798;Halle 2
 SU-2024-00040;Schütz – 40A, 1-polig, 240V coil. Marke: AeroFlow.;Schütz;AeroFlow;EuroKlima Handel;M. Chen;61,13;EUR;Stk;120;5;42;0,610;232;105;549;820255;Halle 3
-SU-2024-00041;Relais – 10A, 240V coil. Marke: Zephyr Air.;Relais;Zephyr Air;EuroKlima Handel;S. Kowalski;19,38;EUR;Stk;12;25;33;12,560;592;649;147;831084;Halle 3
+SU-2024-00041;Relais – 10A, 240V coil. Marke: Aerion Air.;Relais;Aerion Air;EuroKlima Handel;S. Kowalski;19,38;EUR;Stk;12;25;33;12,560;592;649;147;831084;Halle 3
 SU-2024-00042;Schütz – 40A, 3-polig, 24V coil. Marke: Vortec.;Schütz;Vortec;Nordwind Komponenten;P. Dubois;39,20;EUR;Stk;0;10;8;24,530;243;220;352;844511;Halle 2
 SU-2024-00043;Schütz – 60A, 3-polig, 120V coil. Marke: KlimaTech.;Schütz;KlimaTech;EuroKlima Handel;S. Kowalski;43,42;EUR;Stk;50;1;19;2,330;367;553;529;825276;Halle 1
 SU-2024-00044;Druckschalter – 1.0 in wc set, 0.2 diff. Marke: ThermoCore.;Druckschalter;ThermoCore;Wärmepunkt AG;J. Alvarez;37,25;EUR;Stk;0;1;20;12,690;407;151;229;837267;Halle 3
 SU-2024-00045;Lüfterrad – 18 in, 3 blade, CW. Marke: Baltimo.;Lüfterrad;Baltimo;Nordwind Komponenten;K. O'Brien;72,42;EUR;Stk;350;25;6;7,370;652;533;163;831120;Halle 2
 SU-2024-00046;Verdampferregister – 1 ton, R-22, 3 row. Marke: Magnadyne.;Verdampferregister;Magnadyne;Kälte-Technik GmbH;B. Nowak;701,16;EUR;Stk;0;25;36;22,150;795;126;153;846124;Halle 3
-SU-2024-00047;Transformator – 75 VA, 240V pri, 240V sec. Marke: Zephyr Air.;Transformator;Zephyr Air;EuroKlima Handel;L. Nguyen;81,44;EUR;Stk;35;10;28;12,490;395;101;308;829055;Lager Süd
-SU-2024-00048;Kondensatorlüftermotor – 2,00 PS, 460 V, dreiphasig, 3450 RPM, 2-polig. Marke: Zephyr Air.;Kondensatorlüftermotor;Zephyr Air;Nordwind Komponenten;A. Rossi;126,99;EUR;Stk;500;25;21;16,660;211;268;174;825478;Halle 2
+SU-2024-00047;Transformator – 75 VA, 240V pri, 240V sec. Marke: Aerion Air.;Transformator;Aerion Air;EuroKlima Handel;L. Nguyen;81,44;EUR;Stk;35;10;28;12,490;395;101;308;829055;Lager Süd
+SU-2024-00048;Kondensatorlüftermotor – 2,00 PS, 460 V, dreiphasig, 3450 RPM, 2-polig. Marke: Aerion Air.;Kondensatorlüftermotor;Aerion Air;Nordwind Komponenten;A. Rossi;126,99;EUR;Stk;500;25;21;16,660;211;268;174;825478;Halle 2
 SU-2024-00049;Gebläsemotor – 0,75 PS, 460 V, einphasig, 825 RPM, 1-polig. Marke: Northwind.;Gebläsemotor;Northwind;Nordwind Komponenten;M. Chen;102,68;EUR;Stk;500;10;27;7,590;578;284;598;831080;Halle 3
 SU-2024-00050;Induktionsmotor – 1,00 PS, 24 V, 825 RPM, 2-polig. Marke: KlimaTech.;Induktionsmotor;KlimaTech;EuroKlima Handel;E. Johansson;284,18;EUR;Stk;0;1;8;2,430;754;445;62;822838;Halle 2
 SU-2024-00051;Kondensatorlüftermotor – 3,00 PS, 240 V, einphasig, 1075 RPM, 1-polig. Marke: KlimaTech.;Kondensatorlüftermotor;KlimaTech;Kälte-Technik GmbH;D. Thompson;208,84;EUR;Stk;75;1;44;15,320;426;231;577;839713;Halle 3
 SU-2024-00052;Gebläserad – 9 in, 8 in wide, CCW. Marke: KlimaTech.;Gebläserad;KlimaTech;Kälte-Technik GmbH;P. Dubois;88,32;EUR;Stk;35;5;30;14,340;746;458;252;855778;Lager Süd
 SU-2024-00053;Doppel-Betriebskondensator – 55/5 µF, 440 V. Marke: Baltimo.;Doppel-Betriebskondensator;Baltimo;Nordwind Komponenten;S. Kowalski;20,66;EUR;Stk;120;25;41;5,900;230;674;445;824613;Halle 1
-SU-2024-00054;Doppel-Betriebskondensator – 60/5 µF, 440 V. Marke: Zephyr Air.;Doppel-Betriebskondensator;Zephyr Air;Wärmepunkt AG;T. Schmidt;25,91;EUR;Stk;5;5;6;11,830;369;566;149;851421;Halle 3
+SU-2024-00054;Doppel-Betriebskondensator – 60/5 µF, 440 V. Marke: Aerion Air.;Doppel-Betriebskondensator;Aerion Air;Wärmepunkt AG;T. Schmidt;25,91;EUR;Stk;5;5;6;11,830;369;566;149;851421;Halle 3
 SU-2024-00055;Betriebskondensator – 15/5 µF, 440 V. Marke: Magnadyne.;Betriebskondensator;Magnadyne;Kälte-Technik GmbH;E. Johansson;20,62;EUR;Stk;120;1;43;13,150;666;675;172;841961;Halle 3
 SU-2024-00056;Kondensatorlüftermotor – 1,00 PS, 208 V, einphasig, 1725 RPM, 1-polig. Marke: AeroFlow.;Kondensatorlüftermotor;AeroFlow;Kälte-Technik GmbH;R. Patel;150,59;EUR;Stk;75;1;21;16,170;412;388;139;849946;Halle 1
 SU-2024-00057;Induktionsmotor – 0,17 PS, 115 V, 1725 RPM, 1-polig. Marke: Baltimo.;Induktionsmotor;Baltimo;Wärmepunkt AG;S. Kowalski;120,96;EUR;Stk;12;1;21;1,250;480;449;233;843735;Halle 3
@@ -61,11 +61,11 @@ SU-2024-00059;Gebläsemotor – 0,33 PS, 208 V, einphasig, 1625 RPM, 1-polig. Ma
 SU-2024-00060;Betriebskondensator – 60/5 µF, 440 V. Marke: ThermoCore.;Betriebskondensator;ThermoCore;Kälte-Technik GmbH;M. Chen;19,32;EUR;Stk;75;10;9;2,560;845;156;484;825036;Lager Süd
 SU-2024-00061;Schütz – 30A, 3-polig, 120V coil. Marke: Vortec.;Schütz;Vortec;Kälte-Technik GmbH;H. Yamamoto;48,19;EUR;Stk;5;1;36;10,040;436;244;383;844278;Lager Süd
 SU-2024-00062;Anlaufkondensator – 43 µF, 440 V. Marke: Vortec.;Anlaufkondensator;Vortec;Wärmepunkt AG;L. Nguyen;26,27;EUR;Stk;350;5;16;11,670;625;291;381;831295;Halle 2
-SU-2024-00063;Schütz – 20A, 1-polig, 24V coil. Marke: Zephyr Air.;Schütz;Zephyr Air;Kälte-Technik GmbH;R. Patel;46,05;EUR;Stk;20;25;31;13,560;407;384;237;843845;Halle 3
+SU-2024-00063;Schütz – 20A, 1-polig, 24V coil. Marke: Aerion Air.;Schütz;Aerion Air;Kälte-Technik GmbH;R. Patel;46,05;EUR;Stk;20;25;31;13,560;407;384;237;843845;Halle 3
 SU-2024-00064;Relais – 20A, 120V coil. Marke: KlimaTech.;Relais;KlimaTech;Nordwind Komponenten;C. Fernandez;31,87;EUR;Stk;50;10;41;13,680;723;400;565;833596;Lager Süd
 SU-2024-00065;Induktionsmotor – 3,00 PS, 240 V, 3450 RPM, 2-polig. Marke: ProCool.;Induktionsmotor;ProCool;Wärmepunkt AG;C. Fernandez;150,97;EUR;Stk;35;1;9;12,540;861;579;209;859290;Halle 3
 SU-2024-00066;Induktionsmotor – 0,17 PS, 115 V, 3450 RPM, 1-polig. Marke: CryoStar.;Induktionsmotor;CryoStar;EuroKlima Handel;H. Yamamoto;266,42;EUR;Stk;350;5;23;21,120;727;269;362;837491;Lager Süd
-SU-2024-00067;Thermostat – programmable, 24 V. Marke: Zephyr Air.;Thermostat;Zephyr Air;Nordwind Komponenten;H. Yamamoto;97,09;EUR;Stk;500;25;4;5,660;652;441;112;824234;Halle 1
+SU-2024-00067;Thermostat – programmable, 24 V. Marke: Aerion Air.;Thermostat;Aerion Air;Nordwind Komponenten;H. Yamamoto;97,09;EUR;Stk;500;25;4;5,660;652;441;112;824234;Halle 1
 SU-2024-00068;Gebläsemotor – 5,00 PS, 460 V, einphasig, 1075 RPM, 1-polig. Marke: Baltimo.;Gebläsemotor;Baltimo;EuroKlima Handel;L. Nguyen;175,54;EUR;Stk;0;1;15;24,440;85;553;418;838665;Halle 1
 SU-2024-00069;Betriebskondensator – 70/5 µF, 440 V. Marke: Magnadyne.;Betriebskondensator;Magnadyne;Nordwind Komponenten;S. Kowalski;15,43;EUR;Stk;350;25;26;16,910;341;539;390;821046;Lager Süd
 SU-2024-00070;Verflüssigerregister – 2 ton, R-410A, 4 row. Marke: Vortec.;Verflüssigerregister;Vortec;Nordwind Komponenten;L. Nguyen;903,94;EUR;Stk;35;1;27;4,100;244;135;142;830385;Halle 3
@@ -81,18 +81,18 @@ SU-2024-00079;Kondensatorlüftermotor – 0,25 PS, 460 V, dreiphasig, 1075 RPM, 
 SU-2024-00080;Lüfterrad – 24 in, 5 blade, CCW. Marke: Northwind.;Lüfterrad;Northwind;Kälte-Technik GmbH;R. Patel;57,17;EUR;Stk;75;5;4;22,940;342;489;137;855414;Lager Süd
 SU-2024-00081;Gebläsemotor – 0,75 PS, 115 V, dreiphasig, 1075 RPM, 1-polig. Marke: Northwind.;Gebläsemotor;Northwind;Nordwind Komponenten;S. Kowalski;124,54;EUR;Stk;75;1;10;18,840;219;383;199;850840;Halle 3
 SU-2024-00082;Induktionsmotor – 0,33 PS, 230 V, 825 RPM, 1-polig. Marke: Baltimo.;Induktionsmotor;Baltimo;Kälte-Technik GmbH;H. Yamamoto;237,47;EUR;Stk;50;25;12;21,970;505;308;380;825244;Halle 3
-SU-2024-00083;Gasventil – 3/4 in, 24 V, 100k BTU. Marke: Zephyr Air.;Gasventil;Zephyr Air;EuroKlima Handel;E. Johansson;130,23;EUR;Stk;12;10;13;5,490;826;513;242;831978;Halle 2
+SU-2024-00083;Gasventil – 3/4 in, 24 V, 100k BTU. Marke: Aerion Air.;Gasventil;Aerion Air;EuroKlima Handel;E. Johansson;130,23;EUR;Stk;12;10;13;5,490;826;513;242;831978;Halle 2
 SU-2024-00084;Verdampferregister – 1.5 ton, R-454B, 2 row. Marke: ProCool.;Verdampferregister;ProCool;Kälte-Technik GmbH;L. Nguyen;673,73;EUR;Stk;12;1;17;14,650;577;242;222;846767;Lager Süd
 SU-2024-00085;Flammenfühler – 4 in, ceramic. Marke: Vortec.;Flammenfühler;Vortec;Kälte-Technik GmbH;E. Johansson;48,28;EUR;Stk;0;1;39;9,440;572;253;103;830312;Halle 3
-SU-2024-00086;Verdampferregister – 5 ton, R-32, 4 row. Marke: Zephyr Air.;Verdampferregister;Zephyr Air;Kälte-Technik GmbH;B. Nowak;390,09;EUR;Stk;200;1;29;4,840;780;233;410;855915;Halle 2
-SU-2024-00087;Betriebskondensator – 45/5 µF, 370 V. Marke: Zephyr Air.;Betriebskondensator;Zephyr Air;Wärmepunkt AG;E. Johansson;13,26;EUR;Stk;0;1;12;12,480;123;339;246;841641;Halle 1
+SU-2024-00086;Verdampferregister – 5 ton, R-32, 4 row. Marke: Aerion Air.;Verdampferregister;Aerion Air;Kälte-Technik GmbH;B. Nowak;390,09;EUR;Stk;200;1;29;4,840;780;233;410;855915;Halle 2
+SU-2024-00087;Betriebskondensator – 45/5 µF, 370 V. Marke: Aerion Air.;Betriebskondensator;Aerion Air;Wärmepunkt AG;E. Johansson;13,26;EUR;Stk;0;1;12;12,480;123;339;246;841641;Halle 1
 SU-2024-00088;Filter – 14x20x1, MERV 16. Marke: AeroFlow.;Filter;AeroFlow;Kälte-Technik GmbH;S. Kowalski;17,42;EUR;Stk;5;25;14;12,620;422;316;293;820720;Halle 1
 SU-2024-00089;Relais – 30A, 120V coil. Marke: CryoStar.;Relais;CryoStar;Nordwind Komponenten;P. Dubois;42,60;EUR;Stk;12;5;32;11,230;419;248;372;855730;Halle 3
 SU-2024-00090;Keilriemen – A40, v-belt. Marke: Vortec.;Keilriemen;Vortec;Wärmepunkt AG;C. Fernandez;24,29;EUR;Stk;12;1;40;6,300;183;198;375;821993;Halle 2
 SU-2024-00091;Keilriemen – A40, cogged. Marke: Vortec.;Keilriemen;Vortec;Wärmepunkt AG;T. Schmidt;23,93;EUR;Stk;12;1;42;12,870;256;642;281;828942;Halle 2
 SU-2024-00092;Kompressor – 2 ton, 460 V, dreiphasig, R-454B. Marke: AeroFlow.;Kompressor;AeroFlow;Wärmepunkt AG;D. Thompson;886,34;EUR;Stk;50;25;32;19,250;551;180;199;840320;Halle 1
 SU-2024-00093;Betriebskondensator – 70/5 µF, 370 V. Marke: ThermoCore.;Betriebskondensator;ThermoCore;Nordwind Komponenten;A. Rossi;23,71;EUR;Stk;120;1;4;15,670;740;413;291;843723;Lager Süd
-SU-2024-00094;Verflüssigerregister – 3 ton, R-22, 2 row. Marke: Zephyr Air.;Verflüssigerregister;Zephyr Air;Kälte-Technik GmbH;E. Johansson;590,18;EUR;Stk;75;25;42;6,930;626;273;124;837313;Halle 2
+SU-2024-00094;Verflüssigerregister – 3 ton, R-22, 2 row. Marke: Aerion Air.;Verflüssigerregister;Aerion Air;Kälte-Technik GmbH;E. Johansson;590,18;EUR;Stk;75;25;42;6,930;626;273;124;837313;Halle 2
 SU-2024-00095;Transformator – 50 VA, 208V pri, 24V sec. Marke: Northwind.;Transformator;Northwind;EuroKlima Handel;B. Nowak;86,01;EUR;Stk;20;5;10;14,680;166;115;123;839017;Halle 2
 SU-2024-00096;Relais – 15A, 240V coil. Marke: Northwind.;Relais;Northwind;EuroKlima Handel;K. O'Brien;21,72;EUR;Stk;0;1;6;0,910;417;152;341;845894;Lager Süd
 SU-2024-00097;Gasventil – 1/2 in, 24 V, 250k BTU. Marke: ProCool.;Gasventil;ProCool;Wärmepunkt AG;H. Yamamoto;142,29;EUR;Stk;5;1;5;17,560;572;202;496;852711;Halle 3
@@ -103,7 +103,7 @@ SU-2024-00101;Transformator – 40 VA, 208V pri, 240V sec. Marke: CryoStar.;Tran
 SU-2024-00102;Keilriemen – 3L280, cogged. Marke: Vortec.;Keilriemen;Vortec;Kälte-Technik GmbH;L. Nguyen;13,79;EUR;Stk;12;1;8;11,140;201;173;347;836186;Halle 1
 SU-2024-00103;Gebläserad – 11 in, 6 in wide, CCW. Marke: KlimaTech.;Gebläserad;KlimaTech;EuroKlima Handel;E. Johansson;79,69;EUR;Stk;5;1;35;10,780;735;303;550;829023;Lager Süd
 SU-2024-00104;Gebläserad – 10 in, 6 in wide, CCW. Marke: CryoStar.;Gebläserad;CryoStar;Wärmepunkt AG;B. Nowak;80,30;EUR;Stk;12;25;27;20,280;100;115;460;835194;Lager Süd
-SU-2024-00105;Verdampferregister – 1 ton, R-22, 4 row. Marke: Zephyr Air.;Verdampferregister;Zephyr Air;Nordwind Komponenten;D. Thompson;408,64;EUR;Stk;0;5;9;9,160;373;491;101;830555;Lager Süd
+SU-2024-00105;Verdampferregister – 1 ton, R-22, 4 row. Marke: Aerion Air.;Verdampferregister;Aerion Air;Nordwind Komponenten;D. Thompson;408,64;EUR;Stk;0;5;9;9,160;373;491;101;830555;Lager Süd
 SU-2024-00106;Sicherung – 40A, 600 V, blade. Marke: Baltimo.;Sicherung;Baltimo;Nordwind Komponenten;D. Thompson;5,44;EUR;Stk;0;1;28;17,490;495;191;176;849887;Halle 1
 SU-2024-00107;Induktionsmotor – 3,00 PS, 24 V, 3450 RPM, 6-polig. Marke: Baltimo.;Induktionsmotor;Baltimo;Wärmepunkt AG;C. Fernandez;178,96;EUR;Stk;12;1;31;4,180;426;496;413;828464;Halle 1
 SU-2024-00108;Induktionsmotor – 0,25 PS, 115 V, 3450 RPM, 6-polig. Marke: AeroFlow.;Induktionsmotor;AeroFlow;Kälte-Technik GmbH;T. Schmidt;195,93;EUR;Stk;75;1;42;11,370;686;395;74;858337;Halle 3
@@ -113,28 +113,28 @@ SU-2024-00111;Kondensatorlüftermotor – 1,00 PS, 230 V, einphasig, 1075 RPM, 4
 SU-2024-00112;Betriebskondensator – 30/5 µF, 440 V. Marke: CryoStar.;Betriebskondensator;CryoStar;Nordwind Komponenten;L. Nguyen;11,79;EUR;Stk;0;1;13;2,480;746;203;471;842588;Halle 2
 SU-2024-00113;Kondensatorlüftermotor – 0,33 PS, 120 V, einphasig, 3450 RPM, 2-polig. Marke: Magnadyne.;Kondensatorlüftermotor;Magnadyne;Kälte-Technik GmbH;M. Chen;121,38;EUR;Stk;75;1;15;22,220;794;496;319;851940;Halle 3
 SU-2024-00114;Gebläsemotor – 5,00 PS, 230 V, dreiphasig, 825 RPM, 4-polig. Marke: ProCool.;Gebläsemotor;ProCool;EuroKlima Handel;C. Fernandez;150,31;EUR;Stk;5;1;5;15,390;323;504;563;851687;Halle 3
-SU-2024-00115;Klappe – 8 in, motorized. Marke: Zephyr Air.;Klappe;Zephyr Air;Nordwind Komponenten;B. Nowak;152,71;EUR;Stk;500;1;13;24,340;277;619;451;822724;Halle 3
-SU-2024-00116;Schütz – 20A, 3-polig, 120V coil. Marke: Zephyr Air.;Schütz;Zephyr Air;Wärmepunkt AG;K. O'Brien;42,61;EUR;Stk;0;5;27;10,680;734;170;107;823112;Halle 1
+SU-2024-00115;Klappe – 8 in, motorized. Marke: Aerion Air.;Klappe;Aerion Air;Nordwind Komponenten;B. Nowak;152,71;EUR;Stk;500;1;13;24,340;277;619;451;822724;Halle 3
+SU-2024-00116;Schütz – 20A, 3-polig, 120V coil. Marke: Aerion Air.;Schütz;Aerion Air;Wärmepunkt AG;K. O'Brien;42,61;EUR;Stk;0;5;27;10,680;734;170;107;823112;Halle 1
 SU-2024-00117;Schütz – 30A, 1-polig, 240V coil. Marke: KlimaTech.;Schütz;KlimaTech;EuroKlima Handel;H. Yamamoto;40,08;EUR;Stk;200;5;8;6,990;854;679;113;836212;Halle 2
 SU-2024-00118;Doppel-Betriebskondensator – 20/5 µF, 440 V. Marke: ProCool.;Doppel-Betriebskondensator;ProCool;Nordwind Komponenten;M. Chen;17,92;EUR;Stk;20;5;24;18,510;536;513;520;852842;Halle 2
 SU-2024-00119;Schütz – 50A, 1-polig, 24V coil. Marke: AeroFlow.;Schütz;AeroFlow;Nordwind Komponenten;B. Nowak;51,30;EUR;Stk;50;5;36;4,660;655;604;233;838190;Halle 1
-SU-2024-00120;Anlaufkondensator – 189 µF, 370 V. Marke: Zephyr Air.;Anlaufkondensator;Zephyr Air;Wärmepunkt AG;E. Johansson;17,82;EUR;Stk;5;1;45;10,970;402;347;182;844338;Halle 3
+SU-2024-00120;Anlaufkondensator – 189 µF, 370 V. Marke: Aerion Air.;Anlaufkondensator;Aerion Air;Wärmepunkt AG;E. Johansson;17,82;EUR;Stk;5;1;45;10,970;402;347;182;844338;Halle 3
 SU-2024-00121;Gebläsemotor – 0,33 PS, 120 V, dreiphasig, 825 RPM, 4-polig. Marke: CryoStar.;Gebläsemotor;CryoStar;Wärmepunkt AG;K. O'Brien;212,41;EUR;Stk;0;1;5;8,160;322;252;425;836070;Lager Süd
 SU-2024-00122;Gebläsemotor – 0,75 PS, 120 V, dreiphasig, 825 RPM, 6-polig. Marke: ProCool.;Gebläsemotor;ProCool;EuroKlima Handel;B. Nowak;254,45;EUR;Stk;12;5;7;7,030;808;691;176;858872;Halle 1
 SU-2024-00123;Filter – 16x25x4, MERV 16. Marke: Vortec.;Filter;Vortec;EuroKlima Handel;H. Yamamoto;10,61;EUR;Stk;350;10;20;6,580;280;258;438;855366;Lager Süd
 SU-2024-00124;Klappe – 10 in, manual. Marke: KlimaTech.;Klappe;KlimaTech;EuroKlima Handel;K. O'Brien;161,83;EUR;Stk;500;25;18;18,620;641;620;419;851051;Halle 2
 SU-2024-00125;Verflüssigerregister – 4 ton, R-22, 2 row. Marke: Magnadyne.;Verflüssigerregister;Magnadyne;Kälte-Technik GmbH;T. Schmidt;642,85;EUR;Stk;120;10;11;5,380;336;381;383;857821;Halle 2
 SU-2024-00126;Lager – 1/2 in, flange. Marke: Vortec.;Lager;Vortec;Nordwind Komponenten;C. Fernandez;29,30;EUR;Stk;0;10;12;21,170;618;113;405;837290;Halle 1
-SU-2024-00127;Kompressor – 3 ton, 208 V, dreiphasig, R-22. Marke: Zephyr Air.;Kompressor;Zephyr Air;Wärmepunkt AG;R. Patel;1.270,28;EUR;Stk;5;1;27;3,700;153;276;88;848193;Lager Süd
+SU-2024-00127;Kompressor – 3 ton, 208 V, dreiphasig, R-22. Marke: Aerion Air.;Kompressor;Aerion Air;Wärmepunkt AG;R. Patel;1.270,28;EUR;Stk;5;1;27;3,700;153;276;88;848193;Lager Süd
 SU-2024-00128;Kompressor – 5 ton, 208 V, dreiphasig, R-32. Marke: Baltimo.;Kompressor;Baltimo;Nordwind Komponenten;P. Dubois;1.486,44;EUR;Stk;50;10;32;20,430;344;462;163;854161;Halle 3
 SU-2024-00129;Gebläserad – 10-1/2 in, 8 in wide, CCW. Marke: Magnadyne.;Gebläserad;Magnadyne;Kälte-Technik GmbH;A. Rossi;63,15;EUR;Stk;500;1;41;7,440;623;212;143;831679;Halle 1
-SU-2024-00130;Kondensatorlüftermotor – 5,00 PS, 115 V, einphasig, 1075 RPM, 2-polig. Marke: Zephyr Air.;Kondensatorlüftermotor;Zephyr Air;Kälte-Technik GmbH;A. Rossi;141,72;EUR;Stk;350;10;5;0,430;883;108;219;820989;Halle 3
+SU-2024-00130;Kondensatorlüftermotor – 5,00 PS, 115 V, einphasig, 1075 RPM, 2-polig. Marke: Aerion Air.;Kondensatorlüftermotor;Aerion Air;Kälte-Technik GmbH;A. Rossi;141,72;EUR;Stk;350;10;5;0,430;883;108;219;820989;Halle 3
 SU-2024-00131;Kondensatorlüftermotor – 0,33 PS, 208 V, dreiphasig, 825 RPM, 4-polig. Marke: Northwind.;Kondensatorlüftermotor;Northwind;Kälte-Technik GmbH;H. Yamamoto;181,64;EUR;Stk;75;1;8;18,570;483;473;453;849650;Halle 1
 SU-2024-00132;Flammenfühler – 6 in, ceramic. Marke: ThermoCore.;Flammenfühler;ThermoCore;EuroKlima Handel;L. Nguyen;36,78;EUR;Stk;0;25;41;9,190;625;139;304;833393;Halle 2
 SU-2024-00133;Thermostat – non-programmable, 24 V. Marke: Baltimo.;Thermostat;Baltimo;EuroKlima Handel;S. Kowalski;79,39;EUR;Stk;0;1;27;24,060;754;525;94;857792;Halle 3
 SU-2024-00134;Anlaufkondensator – 88 µF, 370 V. Marke: AeroFlow.;Anlaufkondensator;AeroFlow;Wärmepunkt AG;R. Patel;14,64;EUR;Stk;5;1;22;14,100;718;436;343;836279;Halle 3
 SU-2024-00135;Filter – 16x25x1, MERV 13. Marke: AeroFlow.;Filter;AeroFlow;Kälte-Technik GmbH;L. Nguyen;11,26;EUR;Stk;5;25;27;10,500;362;252;521;834851;Halle 3
-SU-2024-00136;Gebläsemotor – 0,17 PS, 208 V, dreiphasig, 1725 RPM, 1-polig. Marke: Zephyr Air.;Gebläsemotor;Zephyr Air;EuroKlima Handel;K. O'Brien;160,98;EUR;Stk;75;10;37;8,640;686;658;122;859497;Lager Süd
+SU-2024-00136;Gebläsemotor – 0,17 PS, 208 V, dreiphasig, 1725 RPM, 1-polig. Marke: Aerion Air.;Gebläsemotor;Aerion Air;EuroKlima Handel;K. O'Brien;160,98;EUR;Stk;75;10;37;8,640;686;658;122;859497;Lager Süd
 SU-2024-00137;Induktionsmotor – 0,75 PS, 460 V, 1625 RPM, 6-polig. Marke: Magnadyne.;Induktionsmotor;Magnadyne;Kälte-Technik GmbH;B. Nowak;239,09;EUR;Stk;50;1;24;8,020;636;282;197;829134;Halle 3
 SU-2024-00138;Druckschalter – 1.0 in wc set, 0.3 diff. Marke: AeroFlow.;Druckschalter;AeroFlow;EuroKlima Handel;T. Schmidt;51,42;EUR;Stk;75;1;5;17,070;683;662;118;843160;Halle 1
 SU-2024-00139;Steuerplatine – 24 V, blower. Marke: Northwind.;Steuerplatine;Northwind;Kälte-Technik GmbH;T. Schmidt;236,55;EUR;Stk;50;10;41;1,170;882;415;377;849740;Halle 2
@@ -165,7 +165,7 @@ SU-2024-00163;Gebläsemotor – 1,50 PS, 230 V, dreiphasig, 1075 RPM, 6-polig. M
 SU-2024-00164;Kondensatorlüftermotor – 2,00 PS, 240 V, einphasig, 1625 RPM, 2-polig. Marke: Vortec.;Kondensatorlüftermotor;Vortec;Kälte-Technik GmbH;K. O'Brien;173,40;EUR;Stk;0;10;34;7,470;204;366;570;848631;Halle 2
 SU-2024-00165;Kondensatorlüftermotor – 0,25 PS, 230 V, dreiphasig, 3450 RPM, 4-polig. Marke: Vortec.;Kondensatorlüftermotor;Vortec;EuroKlima Handel;K. O'Brien;90,22;EUR;Stk;75;25;26;13,260;421;353;194;839925;Halle 3
 SU-2024-00166;Relais – 15A, 24V coil. Marke: Magnadyne.;Relais;Magnadyne;Nordwind Komponenten;M. Chen;16,78;EUR;Stk;0;1;11;21,840;487;481;333;856193;Halle 2
-SU-2024-00167;Schütz – 50A, 3-polig, 240V coil. Marke: Zephyr Air.;Schütz;Zephyr Air;Kälte-Technik GmbH;T. Schmidt;27,55;EUR;Stk;50;1;45;5,710;489;384;112;858124;Halle 3
+SU-2024-00167;Schütz – 50A, 3-polig, 240V coil. Marke: Aerion Air.;Schütz;Aerion Air;Kälte-Technik GmbH;T. Schmidt;27,55;EUR;Stk;50;1;45;5,710;489;384;112;858124;Halle 3
 SU-2024-00168;Steuerplatine – 120 V, ignition. Marke: ProCool.;Steuerplatine;ProCool;EuroKlima Handel;L. Nguyen;265,92;EUR;Stk;35;5;39;16,310;735;480;279;843868;Halle 2
 SU-2024-00169;Kondensatorlüftermotor – 1,50 PS, 208 V, einphasig, 3450 RPM, 2-polig. Marke: ProCool.;Kondensatorlüftermotor;ProCool;Kälte-Technik GmbH;K. O'Brien;216,99;EUR;Stk;120;1;4;14,530;884;215;511;842443;Lager Süd
 SU-2024-00170;Schütz – 40A, 3-polig, 120V coil. Marke: ThermoCore.;Schütz;ThermoCore;Kälte-Technik GmbH;D. Thompson;69,47;EUR;Stk;75;1;26;20,940;825;102;391;848865;Halle 2
@@ -173,7 +173,7 @@ SU-2024-00171;Transformator – 150 VA, 480V pri, 24V sec. Marke: Vortec.;Transf
 SU-2024-00172;Gasventil – 3/4 in, 24 V, 200k BTU. Marke: Baltimo.;Gasventil;Baltimo;Nordwind Komponenten;D. Thompson;105,25;EUR;Stk;0;10;44;2,980;596;535;493;857688;Halle 1
 SU-2024-00173;Lüfterrad – 24 in, 5 blade, CW. Marke: CryoStar.;Lüfterrad;CryoStar;EuroKlima Handel;P. Dubois;59,28;EUR;Stk;5;1;28;0,930;539;544;227;833668;Lager Süd
 SU-2024-00174;Kondensatorlüftermotor – 0,33 PS, 115 V, einphasig, 825 RPM, 4-polig. Marke: Vortec.;Kondensatorlüftermotor;Vortec;Nordwind Komponenten;D. Thompson;165,03;EUR;Stk;35;10;35;0,570;514;251;74;848782;Lager Süd
-SU-2024-00175;Steuerplatine – 120 V, main. Marke: Zephyr Air.;Steuerplatine;Zephyr Air;Nordwind Komponenten;T. Schmidt;212,50;EUR;Stk;12;5;14;15,800;219;182;51;828083;Halle 2
+SU-2024-00175;Steuerplatine – 120 V, main. Marke: Aerion Air.;Steuerplatine;Aerion Air;Nordwind Komponenten;T. Schmidt;212,50;EUR;Stk;12;5;14;15,800;219;182;51;828083;Halle 2
 SU-2024-00176;Schütz – 25A, 1-polig, 120V coil. Marke: Vortec.;Schütz;Vortec;Wärmepunkt AG;R. Patel;58,43;EUR;Stk;50;1;39;11,300;684;216;153;853743;Halle 1
 SU-2024-00177;Kompressor – 1.5 ton, 460 V, einphasig, R-454B. Marke: AeroFlow.;Kompressor;AeroFlow;EuroKlima Handel;B. Nowak;1.211,72;EUR;Stk;50;10;13;15,330;138;588;492;853583;Halle 3
 SU-2024-00178;Verflüssigerregister – 2.5 ton, R-22, 4 row. Marke: Northwind.;Verflüssigerregister;Northwind;Nordwind Komponenten;A. Rossi;628,60;EUR;Stk;200;1;9;1,780;236;545;408;834311;Halle 1
@@ -182,7 +182,7 @@ SU-2024-00180;Kondensatorlüftermotor – 0,75 PS, 240 V, dreiphasig, 3450 RPM, 
 SU-2024-00181;Lüfterrad – 26 in, 5 blade, CW. Marke: CryoStar.;Lüfterrad;CryoStar;Kälte-Technik GmbH;J. Alvarez;95,03;EUR;Stk;350;10;20;19,520;724;114;269;848079;Halle 1
 SU-2024-00182;Gebläsemotor – 3,00 PS, 24 V, dreiphasig, 3450 RPM, 2-polig. Marke: Magnadyne.;Gebläsemotor;Magnadyne;Wärmepunkt AG;E. Johansson;209,13;EUR;Stk;12;25;11;8,180;338;240;167;831523;Halle 2
 SU-2024-00183;Zünder – 120 V, hot surface. Marke: Baltimo.;Zünder;Baltimo;Wärmepunkt AG;J. Alvarez;48,37;EUR;Stk;350;5;41;18,490;104;269;253;845222;Halle 3
-SU-2024-00184;Druckschalter – 0.5 in wc set, 0.2 diff. Marke: Zephyr Air.;Druckschalter;Zephyr Air;EuroKlima Handel;A. Rossi;39,01;EUR;Stk;75;5;8;15,570;633;441;504;830517;Lager Süd
+SU-2024-00184;Druckschalter – 0.5 in wc set, 0.2 diff. Marke: Aerion Air.;Druckschalter;Aerion Air;EuroKlima Handel;A. Rossi;39,01;EUR;Stk;75;5;8;15,570;633;441;504;830517;Lager Süd
 SU-2024-00185;Verflüssigerregister – 5 ton, R-410A, 4 row. Marke: CryoStar.;Verflüssigerregister;CryoStar;Kälte-Technik GmbH;D. Thompson;645,51;EUR;Stk;20;25;44;0,350;347;174;344;824970;Halle 1
 SU-2024-00186;Betriebskondensator – 25/5 µF, 440 V. Marke: Vortec.;Betriebskondensator;Vortec;EuroKlima Handel;C. Fernandez;16,80;EUR;Stk;350;5;39;11,490;214;503;561;851957;Halle 3
 SU-2024-00187;Kondensatorlüftermotor – 0,25 PS, 240 V, dreiphasig, 1625 RPM, 6-polig. Marke: Baltimo.;Kondensatorlüftermotor;Baltimo;Wärmepunkt AG;T. Schmidt;164,59;EUR;Stk;200;25;7;14,220;254;82;588;855166;Halle 2
@@ -208,21 +208,21 @@ SU-2024-00206;Filter – 20x20x2, MERV 8. Marke: CryoStar.;Filter;CryoStar;Wärm
 SU-2024-00207;Induktionsmotor – 0,25 PS, 115 V, 1725 RPM, 1-polig. Marke: ProCool.;Induktionsmotor;ProCool;Wärmepunkt AG;T. Schmidt;159,83;EUR;Stk;120;10;21;17,300;893;451;360;828471;Halle 2
 SU-2024-00208;Lager – 5/8 in, pillow block. Marke: AeroFlow.;Lager;AeroFlow;Wärmepunkt AG;P. Dubois;25,54;EUR;Stk;0;10;10;16,680;496;679;120;823127;Halle 1
 SU-2024-00209;Kondensatorlüftermotor – 0,17 PS, 115 V, dreiphasig, 3450 RPM, 1-polig. Marke: ProCool.;Kondensatorlüftermotor;ProCool;EuroKlima Handel;M. Chen;164,03;EUR;Stk;35;1;21;21,420;336;232;435;854191;Halle 1
-SU-2024-00210;Gebläsemotor – 5,00 PS, 460 V, einphasig, 1625 RPM, 6-polig. Marke: Zephyr Air.;Gebläsemotor;Zephyr Air;Nordwind Komponenten;P. Dubois;191,73;EUR;Stk;50;1;39;6,700;605;240;322;840819;Halle 1
+SU-2024-00210;Gebläsemotor – 5,00 PS, 460 V, einphasig, 1625 RPM, 6-polig. Marke: Aerion Air.;Gebläsemotor;Aerion Air;Nordwind Komponenten;P. Dubois;191,73;EUR;Stk;50;1;39;6,700;605;240;322;840819;Halle 1
 SU-2024-00211;Verdampferregister – 2.5 ton, R-22, 3 row. Marke: ProCool.;Verdampferregister;ProCool;EuroKlima Handel;C. Fernandez;543,02;EUR;Stk;0;25;26;2,110;721;360;341;841522;Halle 3
 SU-2024-00212;Betriebskondensator – 25/5 µF, 370 V. Marke: KlimaTech.;Betriebskondensator;KlimaTech;Wärmepunkt AG;H. Yamamoto;10,18;EUR;Stk;12;5;18;21,650;502;211;536;855647;Halle 2
 SU-2024-00213;Gebläsemotor – 1,00 PS, 230 V, einphasig, 1075 RPM, 4-polig. Marke: Magnadyne.;Gebläsemotor;Magnadyne;Wärmepunkt AG;D. Thompson;207,96;EUR;Stk;0;1;30;17,170;205;686;91;824099;Lager Süd
-SU-2024-00214;Kondensatorlüftermotor – 1,50 PS, 115 V, einphasig, 3450 RPM, 1-polig. Marke: Zephyr Air.;Kondensatorlüftermotor;Zephyr Air;Wärmepunkt AG;L. Nguyen;193,18;EUR;Stk;12;25;37;10,520;489;302;264;853986;Lager Süd
+SU-2024-00214;Kondensatorlüftermotor – 1,50 PS, 115 V, einphasig, 3450 RPM, 1-polig. Marke: Aerion Air.;Kondensatorlüftermotor;Aerion Air;Wärmepunkt AG;L. Nguyen;193,18;EUR;Stk;12;25;37;10,520;489;302;264;853986;Lager Süd
 SU-2024-00215;Verflüssigerregister – 4 ton, R-410A, 3 row. Marke: KlimaTech.;Verflüssigerregister;KlimaTech;Wärmepunkt AG;C. Fernandez;400,90;EUR;Stk;350;1;15;10,570;505;428;327;837913;Halle 1
-SU-2024-00216;Kompressor – 1.5 ton, 460 V, dreiphasig, R-32. Marke: Zephyr Air.;Kompressor;Zephyr Air;EuroKlima Handel;S. Kowalski;1.079,76;EUR;Stk;50;1;22;14,280;605;531;89;856279;Lager Süd
+SU-2024-00216;Kompressor – 1.5 ton, 460 V, dreiphasig, R-32. Marke: Aerion Air.;Kompressor;Aerion Air;EuroKlima Handel;S. Kowalski;1.079,76;EUR;Stk;50;1;22;14,280;605;531;89;856279;Lager Süd
 SU-2024-00217;Relais – 10A, 120V coil. Marke: ProCool.;Relais;ProCool;EuroKlima Handel;K. O'Brien;41,73;EUR;Stk;350;25;7;7,630;251;395;91;846759;Halle 3
 SU-2024-00218;Kompressor – 3 ton, 208 V, dreiphasig, R-410A. Marke: KlimaTech.;Kompressor;KlimaTech;Kälte-Technik GmbH;T. Schmidt;1.492,25;EUR;Stk;350;1;3;15,220;557;683;509;830176;Halle 3
 SU-2024-00219;Anlaufkondensator – 233 µF, 440 V. Marke: ProCool.;Anlaufkondensator;ProCool;Nordwind Komponenten;T. Schmidt;18,86;EUR;Stk;50;5;20;10,250;95;243;132;825338;Halle 3
 SU-2024-00220;Keilriemen – 5L450, v-belt. Marke: ProCool.;Keilriemen;ProCool;Wärmepunkt AG;A. Rossi;24,63;EUR;Stk;20;25;43;5,470;358;90;520;853343;Halle 2
 SU-2024-00221;Gebläsemotor – 2,00 PS, 240 V, einphasig, 3450 RPM, 2-polig. Marke: Magnadyne.;Gebläsemotor;Magnadyne;EuroKlima Handel;E. Johansson;100,47;EUR;Stk;350;1;28;21,360;814;646;413;821521;Halle 2
 SU-2024-00222;Kompressor – 1.5 ton, 230 V, einphasig, R-454B. Marke: Magnadyne.;Kompressor;Magnadyne;Nordwind Komponenten;B. Nowak;893,73;EUR;Stk;0;10;14;10,780;806;248;552;823639;Halle 2
-SU-2024-00223;Induktionsmotor – 2,00 PS, 120 V, 825 RPM, 1-polig. Marke: Zephyr Air.;Induktionsmotor;Zephyr Air;EuroKlima Handel;C. Fernandez;262,85;EUR;Stk;200;1;30;9,890;537;657;426;845485;Lager Süd
-SU-2024-00224;Gebläsemotor – 1,50 PS, 460 V, dreiphasig, 1725 RPM, 4-polig. Marke: Zephyr Air.;Gebläsemotor;Zephyr Air;Nordwind Komponenten;J. Alvarez;95,52;EUR;Stk;200;1;30;20,570;443;347;381;832960;Halle 1
+SU-2024-00223;Induktionsmotor – 2,00 PS, 120 V, 825 RPM, 1-polig. Marke: Aerion Air.;Induktionsmotor;Aerion Air;EuroKlima Handel;C. Fernandez;262,85;EUR;Stk;200;1;30;9,890;537;657;426;845485;Lager Süd
+SU-2024-00224;Gebläsemotor – 1,50 PS, 460 V, dreiphasig, 1725 RPM, 4-polig. Marke: Aerion Air.;Gebläsemotor;Aerion Air;Nordwind Komponenten;J. Alvarez;95,52;EUR;Stk;200;1;30;20,570;443;347;381;832960;Halle 1
 SU-2024-00225;Kondensatorlüftermotor – 0,75 PS, 460 V, dreiphasig, 825 RPM, 6-polig. Marke: Vortec.;Kondensatorlüftermotor;Vortec;Wärmepunkt AG;P. Dubois;146,13;EUR;Stk;0;10;27;24,600;290;489;267;840115;Halle 1
 SU-2024-00226;Kompressor – 5 ton, 460 V, einphasig, R-454B. Marke: CryoStar.;Kompressor;CryoStar;EuroKlima Handel;D. Thompson;1.345,82;EUR;Stk;500;5;29;15,570;547;634;75;850670;Halle 3
 SU-2024-00227;Doppel-Betriebskondensator – 40/5 µF, 370 V. Marke: Magnadyne.;Doppel-Betriebskondensator;Magnadyne;Kälte-Technik GmbH;P. Dubois;26,17;EUR;Stk;120;1;39;20,390;878;215;325;842972;Halle 2
@@ -261,7 +261,7 @@ SU-2024-00259;Induktionsmotor – 3,00 PS, 24 V, 1625 RPM, 4-polig. Marke: Klima
 SU-2024-00260;Kondensatorlüftermotor – 0,50 PS, 460 V, einphasig, 1075 RPM, 2-polig. Marke: Magnadyne.;Kondensatorlüftermotor;Magnadyne;EuroKlima Handel;S. Kowalski;222,27;EUR;Stk;20;10;8;23,340;733;596;358;838965;Halle 2
 SU-2024-00261;Induktionsmotor – 0,17 PS, 460 V, 1075 RPM, 4-polig. Marke: KlimaTech.;Induktionsmotor;KlimaTech;Kälte-Technik GmbH;J. Alvarez;267,47;EUR;Stk;12;5;28;0,510;301;339;365;830837;Lager Süd
 SU-2024-00262;Kompressor – 3 ton, 460 V, einphasig, R-454B. Marke: Baltimo.;Kompressor;Baltimo;Nordwind Komponenten;H. Yamamoto;1.467,45;EUR;Stk;120;1;18;5,750;421;405;329;853829;Halle 3
-SU-2024-00263;Induktionsmotor – 0,33 PS, 230 V, 3450 RPM, 4-polig. Marke: Zephyr Air.;Induktionsmotor;Zephyr Air;Nordwind Komponenten;R. Patel;273,76;EUR;Stk;35;1;17;14,200;326;537;76;826825;Halle 3
+SU-2024-00263;Induktionsmotor – 0,33 PS, 230 V, 3450 RPM, 4-polig. Marke: Aerion Air.;Induktionsmotor;Aerion Air;Nordwind Komponenten;R. Patel;273,76;EUR;Stk;35;1;17;14,200;326;537;76;826825;Halle 3
 SU-2024-00264;Kondensatorlüftermotor – 5,00 PS, 208 V, einphasig, 3450 RPM, 1-polig. Marke: KlimaTech.;Kondensatorlüftermotor;KlimaTech;Kälte-Technik GmbH;R. Patel;168,68;EUR;Stk;75;1;17;8,160;416;451;487;854584;Lager Süd
 SU-2024-00265;Schütz – 20A, 2-polig, 24V coil. Marke: Baltimo.;Schütz;Baltimo;EuroKlima Handel;J. Alvarez;74,98;EUR;Stk;200;1;8;1,630;258;121;383;851771;Lager Süd
 SU-2024-00266;Betriebskondensator – 50/7.5 µF, 440 V. Marke: ThermoCore.;Betriebskondensator;ThermoCore;Wärmepunkt AG;J. Alvarez;21,80;EUR;Stk;50;5;40;2,400;657;360;223;858820;Halle 1
@@ -272,12 +272,12 @@ SU-2024-00270;Verflüssigerregister – 2.5 ton, R-454B, 4 row. Marke: KlimaTech
 SU-2024-00271;Kondensatorlüftermotor – 0,50 PS, 24 V, einphasig, 3450 RPM, 6-polig. Marke: Baltimo.;Kondensatorlüftermotor;Baltimo;Wärmepunkt AG;J. Alvarez;153,04;EUR;Stk;50;1;12;15,430;170;266;78;846189;Halle 1
 SU-2024-00272;Gebläsemotor – 0,17 PS, 120 V, dreiphasig, 1625 RPM, 2-polig. Marke: Vortec.;Gebläsemotor;Vortec;EuroKlima Handel;L. Nguyen;186,08;EUR;Stk;20;1;12;6,650;147;696;319;831657;Halle 3
 SU-2024-00273;Verdampferregister – 5 ton, R-22, 3 row. Marke: ThermoCore.;Verdampferregister;ThermoCore;Kälte-Technik GmbH;K. O'Brien;847,77;EUR;Stk;75;25;27;9,570;389;648;522;838023;Lager Süd
-SU-2024-00274;Kondensatorlüftermotor – 2,00 PS, 120 V, einphasig, 1075 RPM, 4-polig. Marke: Zephyr Air.;Kondensatorlüftermotor;Zephyr Air;Wärmepunkt AG;E. Johansson;149,41;EUR;Stk;120;1;3;3,000;564;347;444;836516;Halle 2
+SU-2024-00274;Kondensatorlüftermotor – 2,00 PS, 120 V, einphasig, 1075 RPM, 4-polig. Marke: Aerion Air.;Kondensatorlüftermotor;Aerion Air;Wärmepunkt AG;E. Johansson;149,41;EUR;Stk;120;1;3;3,000;564;347;444;836516;Halle 2
 SU-2024-00275;Gebläsemotor – 2,00 PS, 230 V, dreiphasig, 3450 RPM, 6-polig. Marke: ThermoCore.;Gebläsemotor;ThermoCore;Kälte-Technik GmbH;M. Chen;227,23;EUR;Stk;0;25;28;14,270;558;492;529;844040;Halle 3
 SU-2024-00276;Transformator – 150 VA, 240V pri, 24V sec. Marke: Magnadyne.;Transformator;Magnadyne;Kälte-Technik GmbH;C. Fernandez;75,67;EUR;Stk;120;1;21;5,830;688;633;79;822685;Halle 1
 SU-2024-00277;Verflüssigerregister – 1 ton, R-454B, 3 row. Marke: CryoStar.;Verflüssigerregister;CryoStar;Kälte-Technik GmbH;H. Yamamoto;907,96;EUR;Stk;5;1;38;21,280;480;191;64;849439;Halle 1
 SU-2024-00278;Verflüssigerregister – 1 ton, R-22, 3 row. Marke: KlimaTech.;Verflüssigerregister;KlimaTech;EuroKlima Handel;K. O'Brien;358,08;EUR;Stk;500;25;36;17,780;242;223;307;832986;Halle 3
-SU-2024-00279;Kompressor – 2 ton, 208 V, einphasig, R-410A. Marke: Zephyr Air.;Kompressor;Zephyr Air;EuroKlima Handel;T. Schmidt;807,22;EUR;Stk;35;1;3;13,270;824;580;353;829930;Halle 3
+SU-2024-00279;Kompressor – 2 ton, 208 V, einphasig, R-410A. Marke: Aerion Air.;Kompressor;Aerion Air;EuroKlima Handel;T. Schmidt;807,22;EUR;Stk;35;1;3;13,270;824;580;353;829930;Halle 3
 SU-2024-00280;Gebläsemotor – 0,25 PS, 460 V, einphasig, 1075 RPM, 1-polig. Marke: Vortec.;Gebläsemotor;Vortec;Kälte-Technik GmbH;S. Kowalski;218,50;EUR;Stk;0;25;13;22,010;124;480;189;826973;Halle 1
 SU-2024-00281;Betriebskondensator – 40/5 µF, 440 V. Marke: Vortec.;Betriebskondensator;Vortec;Wärmepunkt AG;T. Schmidt;15,84;EUR;Stk;5;1;32;17,060;233;145;577;842763;Halle 1
 SU-2024-00282;Verflüssigerregister – 5 ton, R-22, 2 row. Marke: KlimaTech.;Verflüssigerregister;KlimaTech;Nordwind Komponenten;J. Alvarez;542,67;EUR;Stk;20;1;24;11,840;370;690;569;833596;Lager Süd
@@ -285,7 +285,7 @@ SU-2024-00283;Verdampferregister – 3 ton, R-410A, 2 row. Marke: ThermoCore.;Ve
 SU-2024-00284;Kondensatorlüftermotor – 5,00 PS, 24 V, dreiphasig, 1725 RPM, 6-polig. Marke: CryoStar.;Kondensatorlüftermotor;CryoStar;Kälte-Technik GmbH;C. Fernandez;220,65;EUR;Stk;20;10;26;8,310;427;155;267;841983;Halle 2
 SU-2024-00285;Kondensatorlüftermotor – 0,17 PS, 230 V, dreiphasig, 825 RPM, 6-polig. Marke: Vortec.;Kondensatorlüftermotor;Vortec;Wärmepunkt AG;T. Schmidt;208,48;EUR;Stk;0;10;36;7,670;534;340;189;831684;Halle 1
 SU-2024-00286;Kondensatorlüftermotor – 0,75 PS, 120 V, einphasig, 1725 RPM, 4-polig. Marke: ThermoCore.;Kondensatorlüftermotor;ThermoCore;Nordwind Komponenten;R. Patel;178,45;EUR;Stk;350;1;19;17,200;374;332;515;855711;Halle 3
-SU-2024-00287;Betriebskondensator – 35/5 µF, 370 V. Marke: Zephyr Air.;Betriebskondensator;Zephyr Air;Nordwind Komponenten;A. Rossi;17,29;EUR;Stk;200;1;25;19,180;711;131;464;827841;Halle 2
+SU-2024-00287;Betriebskondensator – 35/5 µF, 370 V. Marke: Aerion Air.;Betriebskondensator;Aerion Air;Nordwind Komponenten;A. Rossi;17,29;EUR;Stk;200;1;25;19,180;711;131;464;827841;Halle 2
 SU-2024-00288;Anlaufkondensator – 124 µF, 440 V. Marke: ThermoCore.;Anlaufkondensator;ThermoCore;EuroKlima Handel;H. Yamamoto;25,21;EUR;Stk;5;10;3;5,260;562;396;130;843151;Halle 2
 SU-2024-00289;Kompressor – 2 ton, 230 V, einphasig, R-454B. Marke: ThermoCore.;Kompressor;ThermoCore;Wärmepunkt AG;M. Chen;1.226,27;EUR;Stk;35;1;24;16,440;553;700;260;852658;Lager Süd
 SU-2024-00290;Transformator – 100 VA, 480V pri, 24V sec. Marke: Northwind.;Transformator;Northwind;Nordwind Komponenten;R. Patel;51,53;EUR;Stk;50;25;3;6,940;868;393;227;853544;Halle 2
@@ -293,7 +293,7 @@ SU-2024-00291;Verflüssigerregister – 2 ton, R-22, 4 row. Marke: AeroFlow.;Ver
 SU-2024-00292;Induktionsmotor – 0,33 PS, 208 V, 1725 RPM, 2-polig. Marke: ThermoCore.;Induktionsmotor;ThermoCore;EuroKlima Handel;D. Thompson;211,16;EUR;Stk;12;1;37;1,820;366;617;266;853878;Halle 3
 SU-2024-00293;Transformator – 75 VA, 240V pri, 24V sec. Marke: CryoStar.;Transformator;CryoStar;EuroKlima Handel;R. Patel;66,24;EUR;Stk;35;25;13;13,270;295;422;273;827938;Halle 3
 SU-2024-00294;Verflüssigerregister – 1 ton, R-32, 4 row. Marke: CryoStar.;Verflüssigerregister;CryoStar;Kälte-Technik GmbH;C. Fernandez;954,80;EUR;Stk;50;1;5;8,670;493;203;73;828584;Halle 2
-SU-2024-00295;Kondensatorlüftermotor – 1,50 PS, 24 V, dreiphasig, 825 RPM, 6-polig. Marke: Zephyr Air.;Kondensatorlüftermotor;Zephyr Air;Wärmepunkt AG;L. Nguyen;85,71;EUR;Stk;200;1;43;16,570;360;429;157;847426;Lager Süd
+SU-2024-00295;Kondensatorlüftermotor – 1,50 PS, 24 V, dreiphasig, 825 RPM, 6-polig. Marke: Aerion Air.;Kondensatorlüftermotor;Aerion Air;Wärmepunkt AG;L. Nguyen;85,71;EUR;Stk;200;1;43;16,570;360;429;157;847426;Lager Süd
 SU-2024-00296;Keilriemen – 4L320, v-belt. Marke: ThermoCore.;Keilriemen;ThermoCore;Kälte-Technik GmbH;H. Yamamoto;24,50;EUR;Stk;75;25;7;3,300;896;87;568;830693;Halle 2
 SU-2024-00297;Sicherung – 10A, 600 V, blade. Marke: CryoStar.;Sicherung;CryoStar;Nordwind Komponenten;A. Rossi;8,07;EUR;Stk;75;1;22;7,240;805;147;113;836362;Halle 1
 SU-2024-00298;Kompressor – 4 ton, 230 V, einphasig, R-22. Marke: ProCool.;Kompressor;ProCool;Wärmepunkt AG;J. Alvarez;1.460,28;EUR;Stk;0;1;45;1,100;727;503;243;836482;Halle 2
@@ -324,7 +324,7 @@ SU-2024-00322;Sicherung – 3A, 250 V, cartridge. Marke: Magnadyne.;Sicherung;Ma
 SU-2024-00323;Verdampferregister – 2.5 ton, R-454B, 3 row. Marke: ProCool.;Verdampferregister;ProCool;Nordwind Komponenten;P. Dubois;661,62;EUR;Stk;500;5;20;16,320;642;86;148;825152;Lager Süd
 SU-2024-00324;Gebläsemotor – 3,00 PS, 240 V, dreiphasig, 3450 RPM, 4-polig. Marke: KlimaTech.;Gebläsemotor;KlimaTech;Kälte-Technik GmbH;R. Patel;128,02;EUR;Stk;120;1;14;21,450;118;346;325;858176;Halle 2
 SU-2024-00325;Lager – 3/4 in, sleeve. Marke: Baltimo.;Lager;Baltimo;Nordwind Komponenten;L. Nguyen;36,07;EUR;Stk;120;25;8;22,480;99;286;356;822257;Halle 1
-SU-2024-00326;Induktionsmotor – 5,00 PS, 240 V, 3450 RPM, 2-polig. Marke: Zephyr Air.;Induktionsmotor;Zephyr Air;Nordwind Komponenten;H. Yamamoto;268,83;EUR;Stk;0;1;24;14,030;487;601;415;847998;Halle 1
+SU-2024-00326;Induktionsmotor – 5,00 PS, 240 V, 3450 RPM, 2-polig. Marke: Aerion Air.;Induktionsmotor;Aerion Air;Nordwind Komponenten;H. Yamamoto;268,83;EUR;Stk;0;1;24;14,030;487;601;415;847998;Halle 1
 SU-2024-00327;Transformator – 40 VA, 208V pri, 120V sec. Marke: KlimaTech.;Transformator;KlimaTech;EuroKlima Handel;A. Rossi;71,55;EUR;Stk;350;1;40;15,010;805;324;469;850761;Halle 3
 SU-2024-00328;Kompressor – 4 ton, 460 V, dreiphasig, R-22. Marke: CryoStar.;Kompressor;CryoStar;Wärmepunkt AG;B. Nowak;1.370,08;EUR;Stk;200;25;15;18,520;336;188;104;854840;Halle 3
 SU-2024-00329;Induktionsmotor – 3,00 PS, 208 V, 1625 RPM, 1-polig. Marke: ProCool.;Induktionsmotor;ProCool;EuroKlima Handel;B. Nowak;194,40;EUR;Stk;5;1;12;7,630;99;204;374;826357;Halle 2
@@ -349,11 +349,11 @@ SU-2024-00347;Kondensatorlüftermotor – 1,50 PS, 230 V, dreiphasig, 1625 RPM, 
 SU-2024-00348;Induktionsmotor – 0,33 PS, 460 V, 1625 RPM, 1-polig. Marke: ProCool.;Induktionsmotor;ProCool;EuroKlima Handel;C. Fernandez;220,22;EUR;Stk;20;1;22;13,100;898;573;587;835181;Halle 2
 SU-2024-00349;Kompressor – 1.5 ton, 230 V, dreiphasig, R-454B. Marke: Magnadyne.;Kompressor;Magnadyne;Nordwind Komponenten;D. Thompson;1.832,05;EUR;Stk;20;1;14;0,810;689;444;516;842420;Halle 1
 SU-2024-00350;Verdampferregister – 3 ton, R-22, 3 row. Marke: ProCool.;Verdampferregister;ProCool;EuroKlima Handel;S. Kowalski;752,27;EUR;Stk;75;1;3;8,050;450;512;572;855661;Halle 2
-SU-2024-00351;Transformator – 40 VA, 208V pri, 24V sec. Marke: Zephyr Air.;Transformator;Zephyr Air;Nordwind Komponenten;T. Schmidt;49,67;EUR;Stk;20;25;13;11,770;252;236;134;845830;Halle 1
+SU-2024-00351;Transformator – 40 VA, 208V pri, 24V sec. Marke: Aerion Air.;Transformator;Aerion Air;Nordwind Komponenten;T. Schmidt;49,67;EUR;Stk;20;25;13;11,770;252;236;134;845830;Halle 1
 SU-2024-00352;Gebläsemotor – 1,00 PS, 120 V, einphasig, 3450 RPM, 6-polig. Marke: Vortec.;Gebläsemotor;Vortec;Wärmepunkt AG;J. Alvarez;199,26;EUR;Stk;200;10;25;11,820;885;612;241;821581;Halle 3
 SU-2024-00353;Verdampferregister – 1.5 ton, R-410A, 2 row. Marke: Magnadyne.;Verdampferregister;Magnadyne;Kälte-Technik GmbH;T. Schmidt;749,41;EUR;Stk;200;1;3;8,080;636;559;254;845018;Halle 2
-SU-2024-00354;Kondensatorlüftermotor – 0,50 PS, 460 V, einphasig, 3450 RPM, 2-polig. Marke: Zephyr Air.;Kondensatorlüftermotor;Zephyr Air;Wärmepunkt AG;K. O'Brien;165,85;EUR;Stk;20;25;7;14,720;840;645;336;858222;Halle 2
-SU-2024-00355;Kondensatorlüftermotor – 2,00 PS, 24 V, einphasig, 1625 RPM, 1-polig. Marke: Zephyr Air.;Kondensatorlüftermotor;Zephyr Air;Wärmepunkt AG;P. Dubois;164,49;EUR;Stk;20;1;12;16,840;826;424;539;847410;Halle 1
+SU-2024-00354;Kondensatorlüftermotor – 0,50 PS, 460 V, einphasig, 3450 RPM, 2-polig. Marke: Aerion Air.;Kondensatorlüftermotor;Aerion Air;Wärmepunkt AG;K. O'Brien;165,85;EUR;Stk;20;25;7;14,720;840;645;336;858222;Halle 2
+SU-2024-00355;Kondensatorlüftermotor – 2,00 PS, 24 V, einphasig, 1625 RPM, 1-polig. Marke: Aerion Air.;Kondensatorlüftermotor;Aerion Air;Wärmepunkt AG;P. Dubois;164,49;EUR;Stk;20;1;12;16,840;826;424;539;847410;Halle 1
 SU-2024-00356;Gebläserad – 12 in, 10 in wide, CCW. Marke: CryoStar.;Gebläserad;CryoStar;EuroKlima Handel;B. Nowak;59,51;EUR;Stk;20;1;40;23,960;463;268;274;853735;Halle 1
 SU-2024-00357;Kompressor – 2 ton, 208 V, dreiphasig, R-22. Marke: CryoStar.;Kompressor;CryoStar;Nordwind Komponenten;T. Schmidt;1.820,71;EUR;Stk;0;25;16;12,230;864;225;191;859629;Lager Süd
 SU-2024-00358;Kondensatorlüftermotor – 2,00 PS, 24 V, einphasig, 1725 RPM, 1-polig. Marke: ThermoCore.;Kondensatorlüftermotor;ThermoCore;Kälte-Technik GmbH;M. Chen;185,90;EUR;Stk;500;1;36;11,600;244;483;270;831947;Halle 2
@@ -362,7 +362,7 @@ SU-2024-00360;Sicherung – 3A, 600 V, ceramic. Marke: Baltimo.;Sicherung;Baltim
 SU-2024-00361;Gebläsemotor – 2,00 PS, 115 V, einphasig, 3450 RPM, 2-polig. Marke: CryoStar.;Gebläsemotor;CryoStar;EuroKlima Handel;R. Patel;173,71;EUR;Stk;5;1;3;5,230;132;552;511;843550;Halle 3
 SU-2024-00362;Kondensatorlüftermotor – 0,50 PS, 120 V, dreiphasig, 825 RPM, 2-polig. Marke: KlimaTech.;Kondensatorlüftermotor;KlimaTech;Kälte-Technik GmbH;L. Nguyen;199,98;EUR;Stk;0;25;43;20,210;625;233;246;836049;Halle 3
 SU-2024-00363;Kompressor – 5 ton, 230 V, dreiphasig, R-22. Marke: AeroFlow.;Kompressor;AeroFlow;Wärmepunkt AG;L. Nguyen;1.449,13;EUR;Stk;20;5;19;1,840;568;367;292;850066;Halle 1
-SU-2024-00364;Verflüssigerregister – 5 ton, R-410A, 2 row. Marke: Zephyr Air.;Verflüssigerregister;Zephyr Air;EuroKlima Handel;L. Nguyen;928,83;EUR;Stk;12;5;33;12,270;333;698;583;844640;Lager Süd
+SU-2024-00364;Verflüssigerregister – 5 ton, R-410A, 2 row. Marke: Aerion Air.;Verflüssigerregister;Aerion Air;EuroKlima Handel;L. Nguyen;928,83;EUR;Stk;12;5;33;12,270;333;698;583;844640;Lager Süd
 SU-2024-00365;Kompressor – 4 ton, 460 V, dreiphasig, R-454B. Marke: CryoStar.;Kompressor;CryoStar;Nordwind Komponenten;M. Chen;1.392,01;EUR;Stk;200;25;16;14,920;897;624;75;842143;Halle 2
 SU-2024-00366;Kondensatorlüftermotor – 1,00 PS, 24 V, einphasig, 1625 RPM, 1-polig. Marke: ThermoCore.;Kondensatorlüftermotor;ThermoCore;Kälte-Technik GmbH;H. Yamamoto;152,18;EUR;Stk;500;1;40;16,230;773;258;270;855512;Halle 3
 SU-2024-00367;Gebläsemotor – 0,25 PS, 115 V, einphasig, 825 RPM, 2-polig. Marke: Baltimo.;Gebläsemotor;Baltimo;Wärmepunkt AG;M. Chen;215,98;EUR;Stk;50;5;10;17,930;90;208;120;842041;Halle 2
@@ -374,8 +374,8 @@ SU-2024-00372;Klappe – 10 in, barometric. Marke: CryoStar.;Klappe;CryoStar;Wä
 SU-2024-00373;Filter – 24x24x1, MERV 8. Marke: Baltimo.;Filter;Baltimo;EuroKlima Handel;A. Rossi;19,93;EUR;Stk;75;10;4;8,460;897;508;422;826391;Halle 2
 SU-2024-00374;Kondensatorlüftermotor – 1,00 PS, 460 V, einphasig, 1625 RPM, 2-polig. Marke: Magnadyne.;Kondensatorlüftermotor;Magnadyne;Wärmepunkt AG;T. Schmidt;124,42;EUR;Stk;0;1;13;4,210;823;425;86;844917;Halle 2
 SU-2024-00375;Gebläsemotor – 0,25 PS, 120 V, einphasig, 825 RPM, 6-polig. Marke: Magnadyne.;Gebläsemotor;Magnadyne;Nordwind Komponenten;M. Chen;162,93;EUR;Stk;500;1;25;21,340;452;388;174;825815;Halle 3
-SU-2024-00376;Induktionsmotor – 0,17 PS, 460 V, 1725 RPM, 1-polig. Marke: Zephyr Air.;Induktionsmotor;Zephyr Air;Wärmepunkt AG;K. O'Brien;134,56;EUR;Stk;75;5;24;4,580;507;295;416;857359;Lager Süd
-SU-2024-00377;Gebläsemotor – 0,33 PS, 24 V, dreiphasig, 1725 RPM, 4-polig. Marke: Zephyr Air.;Gebläsemotor;Zephyr Air;Kälte-Technik GmbH;C. Fernandez;237,44;EUR;Stk;200;25;43;15,650;214;482;255;859747;Halle 2
+SU-2024-00376;Induktionsmotor – 0,17 PS, 460 V, 1725 RPM, 1-polig. Marke: Aerion Air.;Induktionsmotor;Aerion Air;Wärmepunkt AG;K. O'Brien;134,56;EUR;Stk;75;5;24;4,580;507;295;416;857359;Lager Süd
+SU-2024-00377;Gebläsemotor – 0,33 PS, 24 V, dreiphasig, 1725 RPM, 4-polig. Marke: Aerion Air.;Gebläsemotor;Aerion Air;Kälte-Technik GmbH;C. Fernandez;237,44;EUR;Stk;200;25;43;15,650;214;482;255;859747;Halle 2
 SU-2024-00378;Verdampferregister – 2 ton, R-22, 3 row. Marke: Magnadyne.;Verdampferregister;Magnadyne;Wärmepunkt AG;R. Patel;417,86;EUR;Stk;350;1;36;21,010;792;600;310;859023;Halle 3
 SU-2024-00379;Kondensatorlüftermotor – 5,00 PS, 230 V, dreiphasig, 1725 RPM, 1-polig. Marke: ThermoCore.;Kondensatorlüftermotor;ThermoCore;Kälte-Technik GmbH;E. Johansson;105,81;EUR;Stk;0;1;16;3,630;875;346;505;845258;Lager Süd
 SU-2024-00380;Keilriemen – B45, fractional hp. Marke: Baltimo.;Keilriemen;Baltimo;Kälte-Technik GmbH;T. Schmidt;15,73;EUR;Stk;350;1;28;23,970;308;558;546;831174;Halle 2
@@ -401,7 +401,7 @@ SU-2024-00399;Gebläsemotor – 0,33 PS, 208 V, einphasig, 1075 RPM, 2-polig. Ma
 SU-2024-00400;Induktionsmotor – 0,75 PS, 460 V, 825 RPM, 1-polig. Marke: Vortec.;Induktionsmotor;Vortec;Nordwind Komponenten;P. Dubois;161,35;EUR;Stk;20;1;11;23,240;553;192;308;852876;Halle 2
 SU-2024-00401;Gebläsemotor – 0,50 PS, 24 V, dreiphasig, 1725 RPM, 1-polig. Marke: KlimaTech.;Gebläsemotor;KlimaTech;Kälte-Technik GmbH;A. Rossi;151,77;EUR;Stk;350;1;22;5,430;260;473;301;856043;Lager Süd
 SU-2024-00402;Gebläsemotor – 0,25 PS, 24 V, dreiphasig, 1625 RPM, 4-polig. Marke: Vortec.;Gebläsemotor;Vortec;EuroKlima Handel;E. Johansson;224,34;EUR;Stk;0;1;33;9,950;795;569;225;840391;Halle 2
-SU-2024-00403;Kondensatorlüftermotor – 0,25 PS, 460 V, dreiphasig, 1075 RPM, 4-polig. Marke: Zephyr Air.;Kondensatorlüftermotor;Zephyr Air;Nordwind Komponenten;T. Schmidt;92,45;EUR;Stk;350;1;32;22,070;278;434;67;831160;Halle 3
+SU-2024-00403;Kondensatorlüftermotor – 0,25 PS, 460 V, dreiphasig, 1075 RPM, 4-polig. Marke: Aerion Air.;Kondensatorlüftermotor;Aerion Air;Nordwind Komponenten;T. Schmidt;92,45;EUR;Stk;350;1;32;22,070;278;434;67;831160;Halle 3
 SU-2024-00404;Induktionsmotor – 0,33 PS, 240 V, 1625 RPM, 4-polig. Marke: Vortec.;Induktionsmotor;Vortec;Nordwind Komponenten;S. Kowalski;129,45;EUR;Stk;5;10;5;16,940;180;618;240;828048;Halle 3
 SU-2024-00405;Transformator – 200 VA, 240V pri, 120V sec. Marke: KlimaTech.;Transformator;KlimaTech;Nordwind Komponenten;L. Nguyen;83,60;EUR;Stk;5;5;14;12,500;492;626;562;824361;Halle 1
 SU-2024-00406;Kompressor – 2.5 ton, 460 V, einphasig, R-32. Marke: Magnadyne.;Kompressor;Magnadyne;EuroKlima Handel;L. Nguyen;1.167,31;EUR;Stk;120;25;32;6,160;713;198;417;856531;Halle 3
@@ -410,36 +410,36 @@ SU-2024-00408;Kondensatorlüftermotor – 1,00 PS, 240 V, einphasig, 825 RPM, 6-
 SU-2024-00409;Gebläsemotor – 5,00 PS, 460 V, dreiphasig, 1725 RPM, 6-polig. Marke: KlimaTech.;Gebläsemotor;KlimaTech;Wärmepunkt AG;T. Schmidt;126,16;EUR;Stk;120;5;39;2,840;227;677;482;838188;Lager Süd
 SU-2024-00410;Kondensatorlüftermotor – 0,33 PS, 208 V, dreiphasig, 3450 RPM, 4-polig. Marke: Baltimo.;Kondensatorlüftermotor;Baltimo;Nordwind Komponenten;A. Rossi;218,02;EUR;Stk;20;25;32;5,270;722;540;213;826095;Lager Süd
 SU-2024-00411;Induktionsmotor – 1,50 PS, 24 V, 825 RPM, 1-polig. Marke: KlimaTech.;Induktionsmotor;KlimaTech;Kälte-Technik GmbH;H. Yamamoto;158,23;EUR;Stk;35;25;36;18,850;419;563;208;853254;Lager Süd
-SU-2024-00412;Gebläsemotor – 1,00 PS, 208 V, dreiphasig, 1625 RPM, 1-polig. Marke: Zephyr Air.;Gebläsemotor;Zephyr Air;Nordwind Komponenten;B. Nowak;112,87;EUR;Stk;500;10;17;9,700;591;81;385;845841;Halle 1
+SU-2024-00412;Gebläsemotor – 1,00 PS, 208 V, dreiphasig, 1625 RPM, 1-polig. Marke: Aerion Air.;Gebläsemotor;Aerion Air;Nordwind Komponenten;B. Nowak;112,87;EUR;Stk;500;10;17;9,700;591;81;385;845841;Halle 1
 SU-2024-00413;Gebläsemotor – 1,00 PS, 208 V, einphasig, 1625 RPM, 2-polig. Marke: Baltimo.;Gebläsemotor;Baltimo;EuroKlima Handel;L. Nguyen;126,03;EUR;Stk;200;5;26;11,420;367;581;82;856831;Halle 2
 SU-2024-00414;Gebläsemotor – 2,00 PS, 24 V, einphasig, 1625 RPM, 4-polig. Marke: CryoStar.;Gebläsemotor;CryoStar;Wärmepunkt AG;R. Patel;198,55;EUR;Stk;350;10;44;19,160;765;487;142;841361;Lager Süd
 SU-2024-00415;Induktionsmotor – 1,50 PS, 24 V, 3450 RPM, 4-polig. Marke: AeroFlow.;Induktionsmotor;AeroFlow;EuroKlima Handel;E. Johansson;198,83;EUR;Stk;350;1;36;13,300;709;323;537;850338;Halle 2
-SU-2024-00416;Kondensatorlüftermotor – 0,75 PS, 240 V, einphasig, 1725 RPM, 4-polig. Marke: Zephyr Air.;Kondensatorlüftermotor;Zephyr Air;Kälte-Technik GmbH;E. Johansson;171,19;EUR;Stk;200;1;42;14,950;782;499;583;846072;Halle 2
-SU-2024-00417;Transformator – 200 VA, 120V pri, 24V sec. Marke: Zephyr Air.;Transformator;Zephyr Air;Kälte-Technik GmbH;J. Alvarez;54,70;EUR;Stk;200;25;24;20,480;686;516;114;841083;Halle 2
+SU-2024-00416;Kondensatorlüftermotor – 0,75 PS, 240 V, einphasig, 1725 RPM, 4-polig. Marke: Aerion Air.;Kondensatorlüftermotor;Aerion Air;Kälte-Technik GmbH;E. Johansson;171,19;EUR;Stk;200;1;42;14,950;782;499;583;846072;Halle 2
+SU-2024-00417;Transformator – 200 VA, 120V pri, 24V sec. Marke: Aerion Air.;Transformator;Aerion Air;Kälte-Technik GmbH;J. Alvarez;54,70;EUR;Stk;200;25;24;20,480;686;516;114;841083;Halle 2
 SU-2024-00418;Transformator – 100 VA, 120V pri, 240V sec. Marke: KlimaTech.;Transformator;KlimaTech;EuroKlima Handel;M. Chen;49,62;EUR;Stk;35;1;35;9,260;200;470;242;826072;Halle 1
 SU-2024-00419;Kondensatorlüftermotor – 3,00 PS, 208 V, einphasig, 1725 RPM, 6-polig. Marke: KlimaTech.;Kondensatorlüftermotor;KlimaTech;Nordwind Komponenten;T. Schmidt;113,58;EUR;Stk;20;10;35;14,450;816;605;163;826196;Halle 3
 SU-2024-00420;Induktionsmotor – 0,50 PS, 460 V, 1725 RPM, 2-polig. Marke: CryoStar.;Induktionsmotor;CryoStar;Kälte-Technik GmbH;H. Yamamoto;226,86;EUR;Stk;120;1;8;13,540;246;689;282;855381;Lager Süd
 SU-2024-00421;Induktionsmotor – 0,25 PS, 24 V, 825 RPM, 2-polig. Marke: Magnadyne.;Induktionsmotor;Magnadyne;Wärmepunkt AG;H. Yamamoto;206,28;EUR;Stk;0;1;44;16,730;839;200;105;853012;Halle 2
 SU-2024-00422;Lager – 5/8 in, ball. Marke: Northwind.;Lager;Northwind;Wärmepunkt AG;R. Patel;20,73;EUR;Stk;75;1;10;2,180;609;348;560;845912;Halle 3
 SU-2024-00423;Kompressor – 5 ton, 208 V, dreiphasig, R-22. Marke: ThermoCore.;Kompressor;ThermoCore;Kälte-Technik GmbH;M. Chen;713,53;EUR;Stk;350;25;14;16,220;170;614;331;822292;Halle 3
-SU-2024-00424;Induktionsmotor – 5,00 PS, 208 V, 825 RPM, 1-polig. Marke: Zephyr Air.;Induktionsmotor;Zephyr Air;EuroKlima Handel;C. Fernandez;127,12;EUR;Stk;0;1;31;22,100;596;644;311;835697;Halle 2
-SU-2024-00425;Gebläsemotor – 0,25 PS, 24 V, dreiphasig, 1725 RPM, 2-polig. Marke: Zephyr Air.;Gebläsemotor;Zephyr Air;Wärmepunkt AG;R. Patel;222,54;EUR;Stk;50;5;11;18,570;806;503;313;843684;Lager Süd
-SU-2024-00426;Induktionsmotor – 0,17 PS, 240 V, 825 RPM, 2-polig. Marke: Zephyr Air.;Induktionsmotor;Zephyr Air;Wärmepunkt AG;T. Schmidt;208,71;EUR;Stk;120;1;38;0,990;628;164;419;849494;Halle 1
-SU-2024-00427;Kondensatorlüftermotor – 0,17 PS, 460 V, dreiphasig, 3450 RPM, 4-polig. Marke: Zephyr Air.;Kondensatorlüftermotor;Zephyr Air;Kälte-Technik GmbH;D. Thompson;180,43;EUR;Stk;50;1;23;4,900;371;206;246;843414;Halle 3
+SU-2024-00424;Induktionsmotor – 5,00 PS, 208 V, 825 RPM, 1-polig. Marke: Aerion Air.;Induktionsmotor;Aerion Air;EuroKlima Handel;C. Fernandez;127,12;EUR;Stk;0;1;31;22,100;596;644;311;835697;Halle 2
+SU-2024-00425;Gebläsemotor – 0,25 PS, 24 V, dreiphasig, 1725 RPM, 2-polig. Marke: Aerion Air.;Gebläsemotor;Aerion Air;Wärmepunkt AG;R. Patel;222,54;EUR;Stk;50;5;11;18,570;806;503;313;843684;Lager Süd
+SU-2024-00426;Induktionsmotor – 0,17 PS, 240 V, 825 RPM, 2-polig. Marke: Aerion Air.;Induktionsmotor;Aerion Air;Wärmepunkt AG;T. Schmidt;208,71;EUR;Stk;120;1;38;0,990;628;164;419;849494;Halle 1
+SU-2024-00427;Kondensatorlüftermotor – 0,17 PS, 460 V, dreiphasig, 3450 RPM, 4-polig. Marke: Aerion Air.;Kondensatorlüftermotor;Aerion Air;Kälte-Technik GmbH;D. Thompson;180,43;EUR;Stk;50;1;23;4,900;371;206;246;843414;Halle 3
 SU-2024-00428;Anlaufkondensator – 161 µF, 440 V. Marke: Magnadyne.;Anlaufkondensator;Magnadyne;Kälte-Technik GmbH;L. Nguyen;27,27;EUR;Stk;120;1;29;14,710;576;249;442;836380;Lager Süd
 SU-2024-00429;Gebläsemotor – 0,50 PS, 240 V, einphasig, 1725 RPM, 4-polig. Marke: Magnadyne.;Gebläsemotor;Magnadyne;EuroKlima Handel;H. Yamamoto;109,27;EUR;Stk;75;1;9;17,260;565;168;553;839564;Lager Süd
 SU-2024-00430;Kompressor – 3 ton, 208 V, einphasig, R-410A. Marke: CryoStar.;Kompressor;CryoStar;Kälte-Technik GmbH;P. Dubois;840,85;EUR;Stk;35;25;21;13,980;333;92;65;826834;Lager Süd
 SU-2024-00431;Kondensatorlüftermotor – 0,50 PS, 24 V, dreiphasig, 3450 RPM, 6-polig. Marke: KlimaTech.;Kondensatorlüftermotor;KlimaTech;EuroKlima Handel;R. Patel;98,75;EUR;Stk;5;1;27;23,180;738;166;184;850718;Lager Süd
 SU-2024-00432;Transformator – 200 VA, 120V pri, 240V sec. Marke: ThermoCore.;Transformator;ThermoCore;Kälte-Technik GmbH;E. Johansson;69,77;EUR;Stk;5;10;14;5,700;324;637;241;826657;Halle 3
 SU-2024-00433;Kondensatorlüftermotor – 0,50 PS, 115 V, einphasig, 3450 RPM, 4-polig. Marke: ProCool.;Kondensatorlüftermotor;ProCool;Kälte-Technik GmbH;D. Thompson;195,11;EUR;Stk;20;1;16;15,590;181;463;415;835656;Halle 1
-SU-2024-00434;Kondensatorlüftermotor – 3,00 PS, 120 V, einphasig, 825 RPM, 1-polig. Marke: Zephyr Air.;Kondensatorlüftermotor;Zephyr Air;EuroKlima Handel;B. Nowak;96,46;EUR;Stk;75;1;9;3,880;656;303;260;853787;Halle 2
+SU-2024-00434;Kondensatorlüftermotor – 3,00 PS, 120 V, einphasig, 825 RPM, 1-polig. Marke: Aerion Air.;Kondensatorlüftermotor;Aerion Air;EuroKlima Handel;B. Nowak;96,46;EUR;Stk;75;1;9;3,880;656;303;260;853787;Halle 2
 SU-2024-00435;Kondensatorlüftermotor – 0,17 PS, 120 V, einphasig, 825 RPM, 1-polig. Marke: Vortec.;Kondensatorlüftermotor;Vortec;Nordwind Komponenten;T. Schmidt;110,62;EUR;Stk;0;1;42;12,290;83;232;374;848398;Halle 3
 SU-2024-00436;Gebläsemotor – 0,33 PS, 230 V, einphasig, 1725 RPM, 1-polig. Marke: ProCool.;Gebläsemotor;ProCool;Wärmepunkt AG;R. Patel;189,10;EUR;Stk;35;5;34;23,060;668;244;588;856843;Lager Süd
 SU-2024-00437;Kondensatorlüftermotor – 5,00 PS, 208 V, einphasig, 1725 RPM, 6-polig. Marke: Baltimo.;Kondensatorlüftermotor;Baltimo;Nordwind Komponenten;M. Chen;116,99;EUR;Stk;0;5;24;19,750;627;269;382;853598;Halle 2
 SU-2024-00438;Induktionsmotor – 0,50 PS, 240 V, 1725 RPM, 1-polig. Marke: CryoStar.;Induktionsmotor;CryoStar;Wärmepunkt AG;S. Kowalski;183,37;EUR;Stk;0;10;19;1,640;190;403;201;827923;Halle 3
 SU-2024-00439;Gebläsemotor – 3,00 PS, 230 V, einphasig, 1625 RPM, 2-polig. Marke: Vortec.;Gebläsemotor;Vortec;EuroKlima Handel;C. Fernandez;163,16;EUR;Stk;50;25;31;3,220;707;262;266;826014;Halle 2
 SU-2024-00440;Verflüssigerregister – 1 ton, R-32, 3 row. Marke: AeroFlow.;Verflüssigerregister;AeroFlow;EuroKlima Handel;A. Rossi;1.010,11;EUR;Stk;50;10;44;10,070;171;114;69;856539;Halle 3
-SU-2024-00441;Kondensatorlüftermotor – 2,00 PS, 208 V, dreiphasig, 1625 RPM, 2-polig. Marke: Zephyr Air.;Kondensatorlüftermotor;Zephyr Air;EuroKlima Handel;H. Yamamoto;81,37;EUR;Stk;75;1;28;4,590;248;221;68;832177;Halle 1
+SU-2024-00441;Kondensatorlüftermotor – 2,00 PS, 208 V, dreiphasig, 1625 RPM, 2-polig. Marke: Aerion Air.;Kondensatorlüftermotor;Aerion Air;EuroKlima Handel;H. Yamamoto;81,37;EUR;Stk;75;1;28;4,590;248;221;68;832177;Halle 1
 SU-2024-00442;Kondensatorlüftermotor – 1,50 PS, 460 V, dreiphasig, 1625 RPM, 1-polig. Marke: AeroFlow.;Kondensatorlüftermotor;AeroFlow;EuroKlima Handel;S. Kowalski;192,50;EUR;Stk;120;1;12;22,780;525;373;437;843613;Halle 3
 SU-2024-00443;Gebläsemotor – 0,33 PS, 240 V, dreiphasig, 3450 RPM, 2-polig. Marke: KlimaTech.;Gebläsemotor;KlimaTech;Wärmepunkt AG;M. Chen;168,38;EUR;Stk;120;1;20;13,270;565;336;235;842497;Halle 2
 SU-2024-00444;Sicherung – 30A, 250 V, blade. Marke: KlimaTech.;Sicherung;KlimaTech;Wärmepunkt AG;J. Alvarez;6,23;EUR;Stk;120;1;42;21,690;769;545;130;857643;Lager Süd
@@ -451,7 +451,7 @@ SU-2024-00449;Gebläsemotor – 0,17 PS, 460 V, dreiphasig, 3450 RPM, 4-polig. M
 SU-2024-00450;Kondensatorlüftermotor – 0,50 PS, 115 V, dreiphasig, 1625 RPM, 4-polig. Marke: Vortec.;Kondensatorlüftermotor;Vortec;Wärmepunkt AG;A. Rossi;192,38;EUR;Stk;350;5;40;22,200;653;198;493;827160;Lager Süd
 SU-2024-00451;Gebläsemotor – 5,00 PS, 460 V, einphasig, 825 RPM, 2-polig. Marke: ThermoCore.;Gebläsemotor;ThermoCore;EuroKlima Handel;D. Thompson;190,64;EUR;Stk;0;10;41;15,530;112;504;92;852724;Halle 3
 SU-2024-00452;Schütz – 50A, 3-polig, 24V coil. Marke: Magnadyne.;Schütz;Magnadyne;Kälte-Technik GmbH;C. Fernandez;29,56;EUR;Stk;200;25;24;24,130;748;379;440;855818;Halle 3
-SU-2024-00453;Gebläsemotor – 0,75 PS, 240 V, dreiphasig, 1625 RPM, 6-polig. Marke: Zephyr Air.;Gebläsemotor;Zephyr Air;Wärmepunkt AG;S. Kowalski;191,77;EUR;Stk;120;1;9;0,590;127;693;598;827124;Lager Süd
+SU-2024-00453;Gebläsemotor – 0,75 PS, 240 V, dreiphasig, 1625 RPM, 6-polig. Marke: Aerion Air.;Gebläsemotor;Aerion Air;Wärmepunkt AG;S. Kowalski;191,77;EUR;Stk;120;1;9;0,590;127;693;598;827124;Lager Süd
 SU-2024-00454;Gebläsemotor – 2,00 PS, 115 V, einphasig, 1725 RPM, 6-polig. Marke: Magnadyne.;Gebläsemotor;Magnadyne;EuroKlima Handel;B. Nowak;147,05;EUR;Stk;35;10;27;12,650;855;457;169;833894;Halle 2
 SU-2024-00455;Kondensatorlüftermotor – 2,00 PS, 208 V, dreiphasig, 1725 RPM, 1-polig. Marke: Baltimo.;Kondensatorlüftermotor;Baltimo;Nordwind Komponenten;A. Rossi;185,32;EUR;Stk;12;5;42;18,500;207;695;467;837473;Lager Süd
 SU-2024-00456;Kondensatorlüftermotor – 0,25 PS, 120 V, dreiphasig, 1625 RPM, 2-polig. Marke: KlimaTech.;Kondensatorlüftermotor;KlimaTech;Kälte-Technik GmbH;S. Kowalski;134,35;EUR;Stk;120;1;17;21,160;215;155;65;828367;Halle 1
@@ -474,7 +474,7 @@ SU-2024-00472;Gebläsemotor – 0,50 PS, 115 V, dreiphasig, 3450 RPM, 1-polig. M
 SU-2024-00473;Induktionsmotor – 0,50 PS, 120 V, 1625 RPM, 6-polig. Marke: AeroFlow.;Induktionsmotor;AeroFlow;Kälte-Technik GmbH;T. Schmidt;247,08;EUR;Stk;350;10;28;24,740;500;448;383;847625;Halle 3
 SU-2024-00474;Gebläsemotor – 0,33 PS, 460 V, dreiphasig, 1725 RPM, 1-polig. Marke: Vortec.;Gebläsemotor;Vortec;Nordwind Komponenten;T. Schmidt;182,62;EUR;Stk;0;10;40;11,610;390;326;488;857125;Halle 2
 SU-2024-00475;Gebläsemotor – 1,00 PS, 460 V, dreiphasig, 1075 RPM, 2-polig. Marke: CryoStar.;Gebläsemotor;CryoStar;Wärmepunkt AG;H. Yamamoto;195,92;EUR;Stk;200;1;30;10,490;687;365;567;850766;Halle 1
-SU-2024-00476;Gebläsemotor – 0,25 PS, 240 V, einphasig, 3450 RPM, 6-polig. Marke: Zephyr Air.;Gebläsemotor;Zephyr Air;EuroKlima Handel;K. O'Brien;113,77;EUR;Stk;200;25;40;24,310;101;410;187;844643;Halle 3
+SU-2024-00476;Gebläsemotor – 0,25 PS, 240 V, einphasig, 3450 RPM, 6-polig. Marke: Aerion Air.;Gebläsemotor;Aerion Air;EuroKlima Handel;K. O'Brien;113,77;EUR;Stk;200;25;40;24,310;101;410;187;844643;Halle 3
 SU-2024-00477;Filter – 16x20x1, MERV 11. Marke: ProCool.;Filter;ProCool;Nordwind Komponenten;M. Chen;16,65;EUR;Stk;35;25;44;8,310;634;143;583;857891;Lager Süd
 SU-2024-00478;Kondensatorlüftermotor – 0,33 PS, 240 V, dreiphasig, 1725 RPM, 4-polig. Marke: KlimaTech.;Kondensatorlüftermotor;KlimaTech;Wärmepunkt AG;T. Schmidt;166,87;EUR;Stk;35;10;27;10,320;794;81;67;832149;Lager Süd
 SU-2024-00479;Gebläsemotor – 3,00 PS, 230 V, einphasig, 1725 RPM, 2-polig. Marke: Northwind.;Gebläsemotor;Northwind;EuroKlima Handel;D. Thompson;107,24;EUR;Stk;200;1;35;3,880;356;183;357;832914;Halle 3
@@ -496,9 +496,9 @@ SU-2024-00494;Kompressor – 1 ton, 230 V, dreiphasig, R-32. Marke: Northwind.;K
 SU-2024-00495;Induktionsmotor – 0,25 PS, 24 V, 1625 RPM, 2-polig. Marke: KlimaTech.;Induktionsmotor;KlimaTech;Nordwind Komponenten;M. Chen;220,05;EUR;Stk;0;1;35;4,290;875;696;354;838517;Lager Süd
 SU-2024-00496;Schütz – 30A, 3-polig, 240V coil. Marke: ThermoCore.;Schütz;ThermoCore;Nordwind Komponenten;H. Yamamoto;48,57;EUR;Stk;5;5;24;11,150;584;209;99;855730;Halle 1
 SU-2024-00497;Induktionsmotor – 3,00 PS, 24 V, 1725 RPM, 6-polig. Marke: AeroFlow.;Induktionsmotor;AeroFlow;Kälte-Technik GmbH;D. Thompson;179,39;EUR;Stk;12;10;18;24,770;732;162;195;853195;Lager Süd
-SU-2024-00498;Induktionsmotor – 5,00 PS, 208 V, 1725 RPM, 2-polig. Marke: Zephyr Air.;Induktionsmotor;Zephyr Air;EuroKlima Handel;M. Chen;223,82;EUR;Stk;120;5;7;22,750;343;186;436;825131;Halle 3
+SU-2024-00498;Induktionsmotor – 5,00 PS, 208 V, 1725 RPM, 2-polig. Marke: Aerion Air.;Induktionsmotor;Aerion Air;EuroKlima Handel;M. Chen;223,82;EUR;Stk;120;5;7;22,750;343;186;436;825131;Halle 3
 SU-2024-00499;Induktionsmotor – 3,00 PS, 120 V, 825 RPM, 4-polig. Marke: AeroFlow.;Induktionsmotor;AeroFlow;EuroKlima Handel;K. O'Brien;117,71;EUR;Stk;12;1;23;17,970;547;296;432;836392;Halle 1
-SU-2024-00500;Sicherung – 20A, 250 V, blade. Marke: Zephyr Air.;Sicherung;Zephyr Air;EuroKlima Handel;P. Dubois;7,02;EUR;Stk;20;10;3;14,300;571;335;143;832262;Halle 1
+SU-2024-00500;Sicherung – 20A, 250 V, blade. Marke: Aerion Air.;Sicherung;Aerion Air;EuroKlima Handel;P. Dubois;7,02;EUR;Stk;20;10;3;14,300;571;335;143;832262;Halle 1
 SU-2024-00501;Induktionsmotor – 1,50 PS, 115 V, 1075 RPM, 1-polig. Marke: ThermoCore.;Induktionsmotor;ThermoCore;Wärmepunkt AG;T. Schmidt;126,49;EUR;Stk;75;1;22;18,620;655;323;303;840413;Halle 2
 SU-2024-00502;Gebläsemotor – 1,50 PS, 115 V, einphasig, 1725 RPM, 4-polig. Marke: Northwind.;Gebläsemotor;Northwind;Nordwind Komponenten;C. Fernandez;138,45;EUR;Stk;350;10;20;8,260;709;115;368;825581;Halle 3
 SU-2024-00503;Kondensatorlüftermotor – 3,00 PS, 115 V, dreiphasig, 1725 RPM, 4-polig. Marke: KlimaTech.;Kondensatorlüftermotor;KlimaTech;Nordwind Komponenten;T. Schmidt;211,69;EUR;Stk;0;25;8;11,280;219;631;473;834959;Lager Süd
@@ -513,15 +513,15 @@ SU-2024-00511;Transformator – 100 VA, 480V pri, 120V sec. Marke: Baltimo.;Tran
 SU-2024-00512;Gebläsemotor – 0,33 PS, 24 V, einphasig, 825 RPM, 4-polig. Marke: Vortec.;Gebläsemotor;Vortec;Nordwind Komponenten;B. Nowak;189,19;EUR;Stk;0;5;21;4,180;869;524;211;843918;Halle 2
 SU-2024-00513;Gebläsemotor – 0,25 PS, 208 V, dreiphasig, 1625 RPM, 4-polig. Marke: CryoStar.;Gebläsemotor;CryoStar;EuroKlima Handel;H. Yamamoto;157,27;EUR;Stk;20;1;17;15,940;343;178;155;841642;Halle 2
 SU-2024-00514;Induktionsmotor – 1,50 PS, 24 V, 1075 RPM, 2-polig. Marke: ThermoCore.;Induktionsmotor;ThermoCore;Nordwind Komponenten;A. Rossi;218,66;EUR;Stk;0;1;36;10,580;350;294;230;853931;Lager Süd
-SU-2024-00515;Kondensatorlüftermotor – 2,00 PS, 24 V, einphasig, 825 RPM, 4-polig. Marke: Zephyr Air.;Kondensatorlüftermotor;Zephyr Air;Wärmepunkt AG;L. Nguyen;206,85;EUR;Stk;75;1;38;18,920;250;328;402;856812;Lager Süd
+SU-2024-00515;Kondensatorlüftermotor – 2,00 PS, 24 V, einphasig, 825 RPM, 4-polig. Marke: Aerion Air.;Kondensatorlüftermotor;Aerion Air;Wärmepunkt AG;L. Nguyen;206,85;EUR;Stk;75;1;38;18,920;250;328;402;856812;Lager Süd
 SU-2024-00516;Kondensatorlüftermotor – 0,75 PS, 240 V, dreiphasig, 1725 RPM, 4-polig. Marke: Vortec.;Kondensatorlüftermotor;Vortec;Wärmepunkt AG;L. Nguyen;145,13;EUR;Stk;75;1;41;8,720;363;321;84;853950;Halle 2
 SU-2024-00517;Induktionsmotor – 0,25 PS, 240 V, 1075 RPM, 4-polig. Marke: ThermoCore.;Induktionsmotor;ThermoCore;Nordwind Komponenten;P. Dubois;162,28;EUR;Stk;500;25;4;8,860;550;328;334;843458;Halle 2
 SU-2024-00518;Gebläsemotor – 0,25 PS, 115 V, einphasig, 1625 RPM, 4-polig. Marke: Magnadyne.;Gebläsemotor;Magnadyne;Nordwind Komponenten;L. Nguyen;125,71;EUR;Stk;75;1;38;7,370;869;210;305;832912;Lager Süd
-SU-2024-00519;Induktionsmotor – 0,33 PS, 230 V, 1625 RPM, 6-polig. Marke: Zephyr Air.;Induktionsmotor;Zephyr Air;EuroKlima Handel;S. Kowalski;194,01;EUR;Stk;200;25;29;15,000;875;225;271;852186;Lager Süd
-SU-2024-00520;Kondensatorlüftermotor – 0,25 PS, 208 V, dreiphasig, 1625 RPM, 1-polig. Marke: Zephyr Air.;Kondensatorlüftermotor;Zephyr Air;EuroKlima Handel;S. Kowalski;190,62;EUR;Stk;50;1;19;15,980;864;208;253;855511;Halle 1
+SU-2024-00519;Induktionsmotor – 0,33 PS, 230 V, 1625 RPM, 6-polig. Marke: Aerion Air.;Induktionsmotor;Aerion Air;EuroKlima Handel;S. Kowalski;194,01;EUR;Stk;200;25;29;15,000;875;225;271;852186;Lager Süd
+SU-2024-00520;Kondensatorlüftermotor – 0,25 PS, 208 V, dreiphasig, 1625 RPM, 1-polig. Marke: Aerion Air.;Kondensatorlüftermotor;Aerion Air;EuroKlima Handel;S. Kowalski;190,62;EUR;Stk;50;1;19;15,980;864;208;253;855511;Halle 1
 SU-2024-00521;Gebläsemotor – 0,25 PS, 240 V, dreiphasig, 1625 RPM, 6-polig. Marke: Vortec.;Gebläsemotor;Vortec;Kälte-Technik GmbH;H. Yamamoto;215,56;EUR;Stk;350;10;31;6,470;457;353;138;848099;Halle 1
 SU-2024-00522;Induktionsmotor – 2,00 PS, 230 V, 1075 RPM, 2-polig. Marke: ThermoCore.;Induktionsmotor;ThermoCore;Wärmepunkt AG;S. Kowalski;217,86;EUR;Stk;5;5;42;22,020;386;297;210;849240;Lager Süd
-SU-2024-00523;Verdampferregister – 1.5 ton, R-22, 4 row. Marke: Zephyr Air.;Verdampferregister;Zephyr Air;Nordwind Komponenten;A. Rossi;709,01;EUR;Stk;0;1;36;2,710;643;147;244;820630;Halle 2
+SU-2024-00523;Verdampferregister – 1.5 ton, R-22, 4 row. Marke: Aerion Air.;Verdampferregister;Aerion Air;Nordwind Komponenten;A. Rossi;709,01;EUR;Stk;0;1;36;2,710;643;147;244;820630;Halle 2
 SU-2024-00524;Kompressor – 1.5 ton, 230 V, einphasig, R-410A. Marke: Baltimo.;Kompressor;Baltimo;Nordwind Komponenten;R. Patel;1.077,34;EUR;Stk;350;5;38;5,550;352;102;518;838321;Lager Süd
 SU-2024-00525;Verdampferregister – 2 ton, R-32, 4 row. Marke: ProCool.;Verdampferregister;ProCool;EuroKlima Handel;K. O'Brien;718,84;EUR;Stk;50;1;10;7,350;367;115;229;836052;Lager Süd
 SU-2024-00526;Induktionsmotor – 1,50 PS, 208 V, 825 RPM, 6-polig. Marke: Baltimo.;Induktionsmotor;Baltimo;Nordwind Komponenten;T. Schmidt;211,62;EUR;Stk;500;1;31;16,180;560;193;596;828521;Halle 1
@@ -531,9 +531,9 @@ SU-2024-00529;Kompressor – 4 ton, 230 V, einphasig, R-454B. Marke: AeroFlow.;K
 SU-2024-00530;Gebläsemotor – 3,00 PS, 115 V, einphasig, 1625 RPM, 4-polig. Marke: Baltimo.;Gebläsemotor;Baltimo;EuroKlima Handel;P. Dubois;120,49;EUR;Stk;5;5;4;16,660;195;612;548;833621;Halle 1
 SU-2024-00531;Gebläsemotor – 1,00 PS, 230 V, dreiphasig, 825 RPM, 2-polig. Marke: Vortec.;Gebläsemotor;Vortec;Wärmepunkt AG;J. Alvarez;113,31;EUR;Stk;350;1;26;5,520;174;90;166;828151;Halle 1
 SU-2024-00532;Kondensatorlüftermotor – 0,25 PS, 460 V, einphasig, 1075 RPM, 6-polig. Marke: Northwind.;Kondensatorlüftermotor;Northwind;Wärmepunkt AG;C. Fernandez;116,03;EUR;Stk;75;1;44;3,940;377;609;576;835494;Halle 1
-SU-2024-00533;Induktionsmotor – 1,00 PS, 240 V, 1625 RPM, 4-polig. Marke: Zephyr Air.;Induktionsmotor;Zephyr Air;Kälte-Technik GmbH;L. Nguyen;239,32;EUR;Stk;12;5;3;20,060;485;268;455;857489;Halle 2
+SU-2024-00533;Induktionsmotor – 1,00 PS, 240 V, 1625 RPM, 4-polig. Marke: Aerion Air.;Induktionsmotor;Aerion Air;Kälte-Technik GmbH;L. Nguyen;239,32;EUR;Stk;12;5;3;20,060;485;268;455;857489;Halle 2
 SU-2024-00534;Kondensatorlüftermotor – 5,00 PS, 230 V, dreiphasig, 825 RPM, 1-polig. Marke: Vortec.;Kondensatorlüftermotor;Vortec;Kälte-Technik GmbH;H. Yamamoto;228,90;EUR;Stk;200;5;34;0,650;824;140;429;836421;Lager Süd
-SU-2024-00535;Induktionsmotor – 0,25 PS, 208 V, 1625 RPM, 6-polig. Marke: Zephyr Air.;Induktionsmotor;Zephyr Air;Nordwind Komponenten;K. O'Brien;240,29;EUR;Stk;200;1;36;5,710;628;156;234;825327;Lager Süd
+SU-2024-00535;Induktionsmotor – 0,25 PS, 208 V, 1625 RPM, 6-polig. Marke: Aerion Air.;Induktionsmotor;Aerion Air;Nordwind Komponenten;K. O'Brien;240,29;EUR;Stk;200;1;36;5,710;628;156;234;825327;Lager Süd
 SU-2024-00536;Kompressor – 1.5 ton, 460 V, dreiphasig, R-22. Marke: Vortec.;Kompressor;Vortec;Kälte-Technik GmbH;B. Nowak;1.156,36;EUR;Stk;20;1;15;8,530;327;375;295;821061;Halle 3
 SU-2024-00537;Kondensatorlüftermotor – 0,75 PS, 24 V, einphasig, 3450 RPM, 2-polig. Marke: AeroFlow.;Kondensatorlüftermotor;AeroFlow;Nordwind Komponenten;E. Johansson;228,01;EUR;Stk;0;1;41;24,000;376;326;397;840694;Lager Süd
 SU-2024-00538;Induktionsmotor – 1,50 PS, 240 V, 1725 RPM, 6-polig. Marke: Magnadyne.;Induktionsmotor;Magnadyne;EuroKlima Handel;R. Patel;202,17;EUR;Stk;120;25;9;24,340;398;271;313;847718;Halle 2
@@ -555,7 +555,7 @@ SU-2024-00553;Induktionsmotor – 2,00 PS, 115 V, 3450 RPM, 1-polig. Marke: Vort
 SU-2024-00554;Kondensatorlüftermotor – 0,17 PS, 240 V, einphasig, 1075 RPM, 6-polig. Marke: ProCool.;Kondensatorlüftermotor;ProCool;EuroKlima Handel;A. Rossi;246,56;EUR;Stk;5;5;16;13,710;488;383;154;852278;Halle 3
 SU-2024-00555;Flammenfühler – 6 in, Kanthal. Marke: Vortec.;Flammenfühler;Vortec;Nordwind Komponenten;L. Nguyen;33,12;EUR;Stk;90;25;45;24,890;83;646;565;839284;Lager Süd
 SU-2024-00556;Schütz – 60A, 3-polig, 120V coil. Marke: KlimaTech.;Schütz;KlimaTech;EuroKlima Handel;S. Kowalski;42,51;EUR;Stk;15;1;19;2,330;367;553;529;825276;Halle 1
-SU-2024-00557;Doppel-Betriebskondensator – 60/5 µF, 440 V. Marke: Zephyr Air.;Doppel-Betriebskondensator;Zephyr Air;Wärmepunkt AG;T. Schmidt;25,39;EUR;Stk;5;5;6;11,830;369;566;149;851421;Halle 3
+SU-2024-00557;Doppel-Betriebskondensator – 60/5 µF, 440 V. Marke: Aerion Air.;Doppel-Betriebskondensator;Aerion Air;Wärmepunkt AG;T. Schmidt;25,39;EUR;Stk;5;5;6;11,830;369;566;149;851421;Halle 3
 SU-2024-00558;Betriebskondensator – 60/5 µF, 440 V. Marke: ThermoCore.;Betriebskondensator;ThermoCore;Kälte-Technik GmbH;M. Chen;19,25;EUR;Stk;0;10;9;2,560;845;156;484;825036;Lager Süd
 SU-2024-00559;Lager – 1-3/16 in, flange. Marke: Vortec.;Lager;Vortec;Nordwind Komponenten;R. Patel;19,58;EUR;Stk;40;25;24;13,020;292;637;249;840897;Halle 1
 SU-2024-00560;Gebläsemotor – 3,00 PS, 24 V, dreiphasig, 3450 RPM, 2-polig. Marke: Magnadyne.;Gebläsemotor;Magnadyne;Wärmepunkt AG;E. Johansson;203,78;EUR;Stk;0;25;11;8,180;338;240;167;831523;Halle 2

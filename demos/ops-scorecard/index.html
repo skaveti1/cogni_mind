@@ -477,6 +477,22 @@ tr.sub td{background:var(--canvas);font-size:12.5px}
 .notused{font-size:11px;color:var(--mute);white-space:nowrap}
 tr.stale td{color:var(--mute)}
 .here{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+/* President view */
+.pvask{border-color:var(--warning);box-shadow:inset 3px 0 0 var(--warning)}
+.pvask.done{border-color:var(--good);box-shadow:inset 3px 0 0 var(--good)}
+.pvask .bd{display:flex;flex-direction:column;gap:12px}
+.pvask .t{font-size:16px;font-weight:600}
+.pvask-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pvask-g>div{display:flex;flex-direction:column;gap:3px}
+@media (max-width:620px){.pvask-g{grid-template-columns:minmax(0,1fr)}}
+.pvsum{border-top:3px solid var(--warning)} .pvsum.ok{border-top-color:var(--good)} .pvsum.late{border-top-color:var(--critical)}
+.pvsum .lead{font-size:16px;line-height:1.55;color:var(--ink)}
+.why{margin:0;padding:10px 14px;background:var(--canvas);color:var(--ink-2);font-size:13px;border-top:1px solid var(--line)}
+.why b{color:var(--ink)}
+.kp{display:grid;grid-template-columns:minmax(0,1fr) auto 112px;gap:12px;align-items:center;padding:10px 14px;border-top:1px solid var(--line)}
+.kp .v{font-size:18px;white-space:nowrap}
+.kph{padding:12px 14px 2px;border-top:1px solid var(--line)}
+@media (max-width:620px){.kp{grid-template-columns:minmax(0,1fr) auto}.kp>.st{grid-column:1/-1}}
 /* Confidence in a moved date */
 .cf{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:600;border-radius:999px;padding:1px 8px;white-space:nowrap;font-family:var(--sans)}
 .cf i{width:6px;height:6px;border-radius:50%;background:currentColor;flex:none}
@@ -1248,25 +1264,50 @@ function sales(){
 }
 
 function president(){
-  const dateShort=now.toLocaleDateString('en-US',{month:'long',day:'numeric'}),lo=LO(),m=M();
+  const dateShort=now.toLocaleDateString('en-US',{month:'long',day:'numeric'}),lo=LO(),lv=lateVal(),booked=Math.min(100,pace+14);
+  const cls=x=>x==='bad'?'late':x==='warn'?'risk':'ok';
+  const PILL=(x,w)=>`<span class="st ${cls(x==='bad'?'warn':x)}"><i></i>${w||(x==='bad'?'Fix underway':x==='warn'?'Watch':'On track')}</span>`;
+  const row=(n,v,t,x,w)=>`<div class="kp"><div class="grow"><span class="t">${n}</span><span class="meta">${t}</span></div><span class="v">${v}</span>${PILL(x,w)}</div>`;
+  const late=new Set(lo.map(o=>o[1]));
+  const top=[['Gulf Coast Distributing','Distributor','$1.84M'],['Sierra Builders Supply','Distributor','$1.52M'],['Northfield Appliance','Dealer','$1.21M']].map(c=>{
+    const isLate=late.has(c[0]),quiet=c[0]==='Northfield Appliance';
+    return {n:c[0],v:c[2],t:c[1]+' · '+(isLate?'one order delayed by the canal wait, new date shared':quiet?'no order in 5 weeks, usually every 2. Rep is calling':'orders on track'),x:isLate?'bad':quiet?'warn':'ok'};});
+  const opsS=lv?'bad':'warn',salesS=top.some(c=>c.x!=='ok')?'warn':'ok',allS=opsS==='bad'||salesS==='bad'?'warn':opsS==='warn'||salesS==='warn'?'warn':'ok';
+  const opsWhy=st.opt.c1==='p1'&&lv?`The canal orders now ship from Central and arrive on time. ${pl(lo.length,'order')} (${money(lv)}) ${lo.length===1?'is':'are'} waiting on a customs exam in Los Angeles, and the team is clearing it.`:lv?`A Panama Canal wait pushed ${pl(lo.length,'order')} (${money(lv)}) behind. The team already has a fix in motion for each one, so customers stay covered.`:'The late orders are back on their dates. Inventory turns are still below target, mostly in the West and Northeast.';
+  const watch=top.filter(c=>c.x!=='ok').map(c=>c.n.split(' ')[0]+(c.x==='bad'?' has one late order, and the team is on it':' is due for a check-in call'));
+  const salesWhy=`Bookings are ahead of plan, and direct orders keep growing.${watch.length?' Next up: '+watch.join('; ')+'.':''}`;
+  const ok1=st.opt.c1==='p1',p1=PLAN.c1.opts[0];
+  const summary=ok1?`Sales is ahead of plan, and direct orders keep growing. The Panama Canal wait is handled: the late orders now ship from Central, and customers get them before their promised dates. The team is clearing the last item, a customs exam in Los Angeles.`:`Sales is ahead of plan, and direct orders keep growing. A Panama Canal wait put a few orders behind. The team already has a fix for each one, so no customer has to get a late order. One step needs your OK, below.`;
+  const ask=ok1?`<div class="card pvask done"><div class="hd"><div class="grow"><h2>Approved by you</h2><p class="meta">Ship the 3 late orders from Central</p></div><span class="st ok"><i></i>Done</span></div>
+      <div class="bd"><p>Trucks are booked from Central. Customers in Atlanta, Mobile and Charlotte get their orders by ${fd(p1.fill)}, before the promised dates. Nobody has to send a late notice.</p></div></div>`
+    :`<div class="card pvask"><div class="hd"><div class="grow"><h2>Needs your OK</h2><p class="meta">Freight over $2,500 needs the president's approval</p></div><span class="st risk"><i></i>1 decision</span></div>
+      <div class="bd"><p class="t">${p1.t}</p>
+        <div class="pvask-g"><div><span class="lab">For customers</span><span>${p1.gain}. No late notices.</span></div><div><span class="lab">Cost</span><span>${p1.cost}</span></div><div><span class="lab">Protects</span><span>${p1.val}</span></div></div>
+        <div class="arow"><span class="meta">Worked out by the co-worker. Recommended by the ocean freight lead.</span><span class="btns"><button type="button" class="btn sm" data-act="open" data-k="c1">See the options</button><button type="button" class="btn sm primary" data-act="opt" data-k="c1" data-o="p1">Approve</button></span></div></div></div>`;
   $('#v-president').innerHTML=`
-  <div class="note"><span>One page for the president. Written from today's data at 6:12 AM. Edit before you send it.</span></div>
-  <div class="card"><div class="hd"><h2 class="cwl">${CW}Operations summary</h2><button type="button" class="btn sm" data-act="copy">Copy the summary</button></div>
-    <div class="bd"><div class="brief" id="brief"><p class="t">Operations summary, ${dateShort}</p><ol>
-      <li>${shipped}% of the ${monthName} revenue commitment has shipped. The pace for today is ${pace}%, so we are ${gap} points behind.</li>
-      <li>On-time delivery is 87% against a 95% target. The main cause is Panama Canal waits on East Coast containers.</li>
-      <li>${lo.length?money(lateVal())+' across '+lo.length+(lo.length===1?' order':' orders')+' is running late. Those customers get new dates today.':'No orders are running late today.'}</li>
-      <li>Inventory turns are 3.7 against a target of 5.0. $5.3M sits in slow and dead stock, mostly in the West and Northeast warehouses.</li>
-      <li>Container cost, the direct-to-dealer share and manual order entry are on plan.</li>
-    </ol></div></div></div>
-  <div class="split even">
-    <div class="card"><div class="hd"><h2>Scorecard at a glance</h2><a class="meta" href="#trends">Trends</a></div>
-      <div class="scroll-x"><table><thead><tr><th>Number</th><th>Now</th><th>Target</th><th>Status</th></tr></thead><tbody>${m.map(x=>`<tr><td>${x.n}</td><td class="t nowrap">${x.v}</td><td class="meta">${x.t}</td><td>${pill(x)}</td></tr>`).join('')}</tbody></table></div></div>
-    <div class="card"><div class="hd"><h2>What the team is doing about it</h2><span class="meta">Owner on each</span></div>
-      <ul class="inbox">${followups().slice(0,4).map(f=>`<li>${f.st}<div class="grow"><p class="t">${f.t}</p><p class="meta">${f.owner} · ${f.since}</p></div><span></span></li>`).join('')}</ul></div>
-  </div>`;
+  <div class="note"><span class="badge">Live</span><span>The president signs in and sees this page any time, with today's numbers. Nobody has to send a report. Updated 6:12 AM.</span></div>
+  <div id="brief" class="pgs">
+    <div class="card pvsum ${cls(allS)}"><div class="hd"><div class="grow"><h2>The business today, ${dateShort}</h2></div>${PILL(allS,'Mostly on track')}<button type="button" class="btn sm" data-act="copy">Copy the summary</button></div>
+      <div class="bd"><p class="lead">${summary}</p></div></div>
+    ${lv||ok1?ask:''}
+    <div class="split even">
+      <div class="card"><div class="hd"><h2>Operations</h2>${PILL(opsS)}</div>
+        <p class="why"><b>Where we stand:</b> ${opsWhy}</p>
+        ${row('On-time delivery','87%','Target 95%. Recovering as the delayed ships arrive.','bad','Recovering')}
+        ${row('Revenue at risk',money(lv),lo.length?pl(lo.length,'order')+' running late':'No orders running late',lv?'bad':'ok',lv?'Fix underway':'')}
+        ${row('Inventory turns','3.7','Target 5.0 · $5.3M in slow or dead stock','warn')}
+        ${row('Shipped this month',shipped+'%','Pace for today is '+pace+'%',gap>5?'bad':gap>0?'warn':'ok')}</div>
+      <div class="card"><div class="hd"><h2>Sales</h2>${PILL('ok','Ahead of plan')}</div>
+        <p class="why"><b>Where we stand:</b> ${salesWhy}</p>
+        ${row('Bookings this month',booked+'%','Of the monthly plan · pace for today is '+pace+'%','ok')}
+        ${row('Direct vs. distributors','34% / 66%','Direct is up from 29% twelve weeks ago. Plan 33%.','ok')}
+        <p class="lab kph">Top 3 customers, sales this quarter</p>
+        ${top.map(c=>row(c.n,c.v,c.t,c.x,c.x==='bad'?'Being handled':c.x==='warn'?'Check in':'')).join('')}</div>
+    </div>
+  </div>
+  <div class="card"><div class="hd"><h2>What the team is already doing</h2><span class="meta">Owner on each · <a href="#trends">All numbers</a></span></div>
+    <ul class="inbox">${followups().slice(0,4).map(f=>`<li>${f.st}<div class="grow"><p class="t">${f.t}</p><p class="meta">${f.owner} · ${f.since}</p></div><span></span></li>`).join('')}</ul></div>`;
 }
-
 function finance(){
   const inbound=C.filter(c=>c.stage<4).reduce((s,c)=>s+c.val,0);
   $('#v-finance').innerHTML=`

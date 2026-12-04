@@ -21,7 +21,7 @@ export function PlmHeader({
             PLM Document Intelligence
           </p>
           <p className="mt-0.5 font-mono text-[0.6rem] uppercase tracking-[0.14em] text-muted">
-            ACS · Door Hardware
+            Kestrel · Door Hardware
           </p>
         </div>
       </div>
